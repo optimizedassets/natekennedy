@@ -2,7 +2,7 @@
 title: "Does asking for money scare the h*ll out of you?"
 date: "2023-01-03T10:13:08"
 excerpt: "Does asking for money scare the hell out of you? Listen, if you’re anything like I used to be, you hate asking for money. It feels uncomfortable, awkward and honestly…a…"
-image: "../../assets/wp/2023/01/Does-asking-for-money-scare-the-hll-out-of-you-1.png"
+image: "../../assets/covers/does-asking-for-money-scare-the-hll-out-of-you.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

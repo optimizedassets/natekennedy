@@ -2,7 +2,7 @@
 title: "Two Health Hacks For Busy Entrepreneurs"
 date: "2017-01-09T11:49:48"
 excerpt: "Fitness is easier than we make it. New Year is upon us, so people are trying to think about what they’re going to do to get back in shape, what…"
-image: "../../assets/wp/2017/01/Two-Health-Hacks-For-Busy-Entrepreneurs.png"
+image: "../../assets/covers/two-health-tips-for-healthy-habits.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

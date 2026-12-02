@@ -2,7 +2,7 @@
 title: "Clear Goals Help You Go the Distance"
 date: "2023-04-04T11:29:24"
 excerpt: "What do you want out of life? Most of us have a vague idea of what we want… Time with our families, good health, more money, doing something that matters…"
-image: "../../assets/wp/2023/04/A-lesson-from-THREE-bank-collapses-1.png"
+image: "../../assets/covers/clear-goals-help-you-go-the-distance.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

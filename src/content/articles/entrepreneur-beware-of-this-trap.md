@@ -2,7 +2,7 @@
 title: "Entrepreneur: Beware of this trap"
 date: "2023-02-14T12:03:11"
 excerpt: "Important question for you… Do you feel like you’re falling behind? Like all the other entrepreneurs are doing better than you… Making more money than you… Happier than you… Listen,…"
-image: "../../assets/wp/2023/02/how-to-make-better-business-decisions-1.png"
+image: "../../assets/covers/entrepreneur-beware-of-this-trap.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

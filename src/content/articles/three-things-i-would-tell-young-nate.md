@@ -2,7 +2,7 @@
 title: "Three things I would tell young Nate…"
 date: "2023-03-01T13:46:50"
 excerpt: "Ever wish you could teach your younger self a few lessons? Save them from some pain and failures…while that would be nice – we can’t change the past. But I…"
-image: "../../assets/wp/2023/03/bad-months-3.png"
+image: "../../assets/covers/three-things-i-would-tell-young-nate.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

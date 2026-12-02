@@ -2,7 +2,7 @@
 title: "4 tips to make your business more profitable (and fun)"
 date: "2022-11-22T14:19:29"
 excerpt: "Today, I’ve got 4 quick tips for making your business more profitable and fun. Stop focusing on your weaknesses People will tell you to focus on your weaknesses. Improve what…"
-image: "../../assets/wp/2022/11/4-tips-to-make-your-business-more-profitable-and-fun.png"
+image: "../../assets/covers/4-tips-to-make-your-business-more-profitable-and-fun.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

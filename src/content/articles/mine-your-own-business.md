@@ -2,7 +2,7 @@
 title: "Mine your own business!"
 date: "2022-12-09T16:19:21"
 excerpt: "Do you suffer from shiny object syndrome? Defined as: “A continual state of distraction brought on by an ongoing belief that there is something new worth pursuing.” As a rule…"
-image: "../../assets/wp/2022/12/28C95D00-392D-4866-AB9B-2CEA8C56E3BC.png"
+image: "../../assets/covers/mine-your-own-business.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

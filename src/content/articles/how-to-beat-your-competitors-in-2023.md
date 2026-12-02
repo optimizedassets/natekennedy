@@ -2,7 +2,7 @@
 title: "How to beat your competitors in 2023"
 date: "2022-12-08T09:51:47"
 excerpt: "Not many people know this — but if you want to beat your competitors in 2023… December 2022 is your greatest month of leverage. Here’s why, every year, when the…"
-image: "../../assets/wp/2022/12/F2C91DBB-B3AE-4466-A337-6EF9845C784D.png"
+image: "../../assets/covers/how-to-beat-your-competitors-in-2023.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

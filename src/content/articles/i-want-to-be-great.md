@@ -2,7 +2,7 @@
 title: "Life Ain’t Easy & Greatness Ain’t Given – It’s Earned"
 date: "2022-03-22T20:26:00"
 excerpt: "This is a simple truth I hope for more people to understand in life. My smart, beautiful wife and I will once in a while talk about the Dark Days…"
-image: "../../assets/wp/2022/03/Life-Aint-Easy-Greatness-Aint-Given-.png"
+image: "../../assets/covers/i-want-to-be-great.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

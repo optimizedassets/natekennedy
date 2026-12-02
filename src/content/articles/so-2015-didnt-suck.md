@@ -2,7 +2,7 @@
 title: "So 2015 Didn’t Suck And Here Is Why"
 date: "2022-01-01T08:22:00"
 excerpt: "It actually turned out to be pretty damn amazing. As I think back to previous year ends, prior to this past one, I don’t remember having complete fulfillment like I do…"
-image: "../../assets/wp/2016/01/familyphoto.jpg"
+image: "../../assets/covers/so-2015-didnt-suck.jpg"
 section: "fitness"
 category: "Business"
 ---

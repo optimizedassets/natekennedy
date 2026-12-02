@@ -2,7 +2,7 @@
 title: "How To Build a Marketing Strategy For Your Personal Brand"
 date: "2022-03-15T07:19:00"
 excerpt: "Here is my Structure & Strategy for the next 12 months to develop and reach an audience of 1,000,000 people per month. I recently decided to re-launch NateKennedy.com with a focus on delivering…"
-image: "../../assets/wp/2022/03/How-To-Build-a-Marketing-Strategy-For-Your-Personal-Brand.png"
+image: "../../assets/covers/build-marketing-strategy.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

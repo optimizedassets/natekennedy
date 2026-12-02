@@ -2,7 +2,7 @@
 title: "Should you ”love” your business?"
 date: "2023-01-17T10:57:12"
 excerpt: "Someone asked me a surprising question the other day. “Do I love my business?” That threw me for a loop…because it felt like the answer should be. “YES!”… But I…"
-image: "../../assets/wp/2023/01/BREAK-GLASS-In-case-of-recession-3.png"
+image: "../../assets/covers/should-you-love-your-business.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

@@ -2,7 +2,7 @@
 title: "Is it dead or do you need to evolve?"
 date: "2023-03-07T17:27:39"
 excerpt: "There’s tons of chatter about which marketing channels are dead… They say: ❌ Email is dead ❌ Facebook ads are dead ❌ Google ads are dead ❌ Webinars are dead…"
-image: "../../assets/wp/2023/03/bad-months-4.png"
+image: "../../assets/covers/is-it-dead-or-do-you-need-to-evolve.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

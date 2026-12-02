@@ -2,7 +2,7 @@
 title: "Why can’t you have it all?"
 date: "2023-02-02T10:43:07"
 excerpt: "If you’ve ever shared your dreams, someone probably warned you that “you can’t have it all.” That really pisses me off… Why? Because you CAN have it all. Money to…"
-image: "../../assets/wp/2023/02/Where-do-you-go-for-validation-1.png"
+image: "../../assets/covers/why-cant-you-have-it-all.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

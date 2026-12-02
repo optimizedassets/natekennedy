@@ -2,7 +2,7 @@
 title: "Money Just Changes It’s Flow Pattern"
 date: "2022-10-17T10:22:24"
 excerpt: "Money doesn’t go away it just flows to different places. When the 2 weeks to slow the Curve happened we saw some businesses explode. Real Estate Skyrocketed. Our house alone…"
-image: "../../assets/wp/2022/10/0BB06379-8CF9-4C19-8F80-808EA1F76282.jpeg"
+image: "../../assets/covers/money-just-changes-its-flow-pattern.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

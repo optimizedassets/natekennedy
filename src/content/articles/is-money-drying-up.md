@@ -2,7 +2,7 @@
 title: "Is Money Drying Up?"
 date: "2022-11-09T10:49:12"
 excerpt: "Does it feel like money’s drying up? In some markets, it is…but that’s nothing to worry about. Because there’s a truth about money that you need to know… Money never…"
-image: "../../assets/wp/2022/11/8CF836B4-8598-49B7-BE95-FA75331E8BAD.png"
+image: "../../assets/covers/is-money-drying-up.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

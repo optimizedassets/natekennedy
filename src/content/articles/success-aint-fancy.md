@@ -2,7 +2,7 @@
 title: "Success ain’t fancy"
 date: "2023-01-11T10:33:14"
 excerpt: "Do you want to be “successful”? Then don’t do 90% of the bullsh*t you see everyone else doing. Don’t fake it… Don’t hustle till you die… Don’t flaunt your money…"
-image: "../../assets/wp/2023/01/success-aint-fancy.png"
+image: "../../assets/covers/success-aint-fancy.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

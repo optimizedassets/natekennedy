@@ -2,6 +2,7 @@
 title: "Simple Content Marketing Hacks That Help You Stand Out From Your Competition"
 date: "2020-02-01T08:39:01"
 excerpt: "One of the things I have seen investors and agents struggle with the most is finding ways to stand out and differentiate themselves from the competition. Many people are under…"
+image: "../../assets/covers/simple-content-marketing-hacks.jpg"
 section: "marketing"
 category: "Marketing"
 ---

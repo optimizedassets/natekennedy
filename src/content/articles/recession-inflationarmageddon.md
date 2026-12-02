@@ -2,7 +2,7 @@
 title: "Recession. Inflation…Armageddon?"
 date: "2022-10-26T10:31:56"
 excerpt: "Here’s the thing… You probably heard our President throwing the word “armageddon” around. Guess we’re supposed to add that to the list of things we’re scared of these days… Along…"
-image: "../../assets/wp/2022/10/Money-Just-Changes-Its-Flow-Pattern.png"
+image: "../../assets/covers/recession-inflationarmageddon.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

@@ -2,7 +2,7 @@
 title: "BREAK GLASS: In case of recession"
 date: "2023-01-13T11:03:44"
 excerpt: "So the “R” word’s been popping up more and more lately… I’ll be honest – I don’t know if we’re already in a recession…or if one is even going to…"
-image: "../../assets/wp/2023/01/BREAK-GLASS-In-case-of-recession.png"
+image: "../../assets/covers/break-glass-in-case-of-recession.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

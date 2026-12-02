@@ -2,7 +2,7 @@
 title: "Simple trick for landing clients at live events"
 date: "2022-10-26T11:22:54"
 excerpt: "Hey there, Ever leave a live event feeling like it was a massive waste? Happens a lot. But here’s a simple trick for maximizing your time and landing more clients…"
-image: "../../assets/wp/2022/10/Simple-trick-for-landing-clients-at-live-events.png"
+image: "../../assets/covers/simple-trick-for-landing-clients-at-live-events.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

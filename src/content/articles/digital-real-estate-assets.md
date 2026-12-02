@@ -2,6 +2,7 @@
 title: "How To Own And Sell Digital Real Estate Assets"
 date: "2017-01-27T11:26:51"
 excerpt: "[video_player type=”embed” width=”560″ height=”315″ align=”center” margin_top=”0″ margin_bottom=”20″][/video_player] A Simple Blueprint For Owning Digital Assets There is an Alternative when it comes to owning an online business. It doesn’t require making…"
+image: "../../assets/covers/digital-real-estate-assets.jpg"
 section: "entrepeneurs"
 category: "Entrepeneurs"
 ---

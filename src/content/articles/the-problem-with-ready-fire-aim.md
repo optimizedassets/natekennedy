@@ -2,7 +2,7 @@
 title: "The problem with “ready, fire, aim”"
 date: "2022-12-29T12:25:10"
 excerpt: "You ever heard of “Ready, fire, aim”? The decision-making approach that encourages entrepreneurs to act without thinking… Yeah, I know I’m generalizing here – but I’m honestly getting a little…"
-image: "../../assets/wp/2022/12/A-simple-method-for-generating-more-revenue-1.png"
+image: "../../assets/covers/the-problem-with-ready-fire-aim.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

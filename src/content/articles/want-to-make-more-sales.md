@@ -2,7 +2,7 @@
 title: "Want to make more sales?"
 date: "2023-02-16T10:55:32"
 excerpt: "Do you want to make more sales? Then I’ve got some advice…sell to LESS people. You see, many companies, especially when they’re just getting started, try to sell to a…"
-image: "../../assets/wp/2023/02/WANT-TO-MAKE-MORE-SALES.png"
+image: "../../assets/covers/want-to-make-more-sales.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

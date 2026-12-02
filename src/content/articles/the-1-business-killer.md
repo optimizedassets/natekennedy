@@ -2,7 +2,7 @@
 title: "The #1 business killer"
 date: "2023-03-16T11:34:26"
 excerpt: "Everyone’s got one, but few can keep it in check… I’m talking about ego. The part of your mind that is constantly fighting to “protect” you and validate your identity…."
-image: "../../assets/wp/2023/03/bad-months-7.png"
+image: "../../assets/covers/the-1-business-killer.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

@@ -62,7 +62,7 @@ const testimonials = [
     </div>
     <div class="articles">
       {articles.map((a) => (
-        <PostCard href={articleUrl(a)} title={a.data.title} excerpt={a.data.excerpt} image={a.data.image} verb="Read" />
+        <PostCard href={articleUrl(a)} title={a.data.title} excerpt={a.data.excerpt} image={a.data.image} verb="Read" hideTitle />
       ))}
     </div>
   </section>

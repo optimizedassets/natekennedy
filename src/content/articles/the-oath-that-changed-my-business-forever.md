@@ -2,7 +2,7 @@
 title: "The Oath That Changed My Business & Made It Fun Again"
 date: "2016-02-20T07:57:31"
 excerpt: "There are days when I am in the trenches with my team, second guessing myself with the Urge to YELL – Peace – Lone Wolf is Out. Then Roll into the closest Pub with my…"
-image: "../../assets/wp/2016/02/99399D10-BD14-40E0-A6D7-4CA5E5C45480.jpeg"
+image: "../../assets/covers/the-oath-that-changed-my-business-forever.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

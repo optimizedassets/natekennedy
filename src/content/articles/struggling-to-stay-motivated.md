@@ -2,7 +2,7 @@
 title: "Struggling to stay motivated?"
 date: "2023-03-14T13:26:12"
 excerpt: "Do you struggle to stay motivated? Listen, when I get my ass kicked or feel uninspired – it can feel impossible to get motivated. No amount of self-help books, podcasts…"
-image: "../../assets/wp/2023/03/bad-months-6.png"
+image: "../../assets/covers/struggling-to-stay-motivated.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

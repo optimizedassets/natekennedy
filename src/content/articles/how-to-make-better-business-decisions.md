@@ -2,7 +2,7 @@
 title: "How to make better business decisions"
 date: "2023-02-09T10:32:00"
 excerpt: "Have you ever made a decision based on emotions instead of data? Yeah, me too. Now let me ask – how many of those decisions turned out well? Not many,…"
-image: "../../assets/wp/2023/02/how-to-make-better-business-decisions.png"
+image: "../../assets/covers/how-to-make-better-business-decisions.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

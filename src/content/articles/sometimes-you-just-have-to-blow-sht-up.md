@@ -2,7 +2,7 @@
 title: "Sometimes you just have to blow sh*t up…"
 date: "2023-02-28T12:26:13"
 excerpt: "Question for you… Which parts of your life feel comfortable? Think about it carefully – is it your business, your health or maybe a relationship? Whatever area it is, sometimes,…"
-image: "../../assets/wp/2023/02/bad-months-2.png"
+image: "../../assets/covers/sometimes-you-just-have-to-blow-sht-up.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

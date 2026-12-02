@@ -2,7 +2,7 @@
 title: "A lesson from THREE bank collapses"
 date: "2023-03-30T12:29:28"
 excerpt: "Banks only collapse in third-world countries, right? Well, until a couple weeks ago that was normally true. But we just saw the collapse of three giant banks right here in…"
-image: "../../assets/wp/2023/03/A-lesson-from-THREE-bank-collapses.png"
+image: "../../assets/covers/a-lesson-from-three-bank-collapses.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

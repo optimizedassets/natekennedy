@@ -2,7 +2,7 @@
 title: "Do you hate selling?"
 date: "2023-02-07T10:52:04"
 excerpt: "Do you hate selling? Most coaches love helping people and hate selling to them… But the reality is, if you want to help more people, you need to sell. Here’s…"
-image: "../../assets/wp/2023/02/Do-you-hate-selling.png"
+image: "../../assets/covers/do-you-hate-selling.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

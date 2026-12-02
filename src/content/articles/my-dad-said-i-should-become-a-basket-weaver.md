@@ -2,7 +2,7 @@
 title: "My dad said I should become a basket weaver"
 date: "2023-03-09T10:36:36"
 excerpt: "Do you remember when you knew that you would become a business owner? For me, it was during an uncomfortable drive with my dad where he had just seen my…"
-image: "../../assets/wp/2023/03/bad-months-5.png"
+image: "../../assets/covers/my-dad-said-i-should-become-a-basket-weaver.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

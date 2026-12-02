@@ -2,7 +2,7 @@
 title: "#1 way to become the person you dream of being"
 date: "2023-01-26T09:42:00"
 excerpt: "Want to know the #1 way to become the person you dream of becoming? I’ll tell you this – it’s NOT “investing” in a new phone, new shoes or a…"
-image: "../../assets/wp/2023/01/1-way-to-become-the-person-you-dream-of-being.png"
+image: "../../assets/covers/1-way-to-become-the-person-you-dream-of-being.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

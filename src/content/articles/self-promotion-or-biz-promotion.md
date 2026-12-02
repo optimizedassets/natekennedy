@@ -2,7 +2,7 @@
 title: "Self-promotion or biz promotion?"
 date: "2023-03-28T12:59:44"
 excerpt: "What do your prospects see on your social media feeds? Endless selfies and self-congratulatory posts… Or valuable content that promotes your expertise and business? Listen, social media is a powerful…"
-image: "../../assets/wp/2023/03/bad-months-9.png"
+image: "../../assets/covers/self-promotion-or-biz-promotion.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

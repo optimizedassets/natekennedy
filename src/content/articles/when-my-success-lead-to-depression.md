@@ -2,7 +2,7 @@
 title: "When my success leads to depression"
 date: "2023-01-18T10:37:11"
 excerpt: "Have you ever battled depression? Yes? Then you’re in good company. Because a whopping 30% of other entrepreneurs do too… What’s crazy to me, though – is that only 7%…"
-image: "../../assets/wp/2023/01/When-my-success-lead-to-depression-1.png"
+image: "../../assets/covers/when-my-success-lead-to-depression.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

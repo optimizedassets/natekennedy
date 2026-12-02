@@ -2,7 +2,7 @@
 title: "3 Things You Need For A Successful Newsletter"
 date: "2025-01-30T12:36:27"
 excerpt: "Starting a newsletter business is a great way to make money and share what you know with others. But to make it work, there are three big things you need…"
-image: "../../assets/wp/2025/01/Start-a-newsletter.png"
+image: "../../assets/covers/3-things-you-need-for-a-successful-newsletter.jpg"
 section: "newsletters"
 category: "Newsletters"
 ---

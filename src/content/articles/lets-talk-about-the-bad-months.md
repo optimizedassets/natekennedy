@@ -2,7 +2,7 @@
 title: "Let’s talk about the “bad months”.."
 date: "2023-02-23T13:49:27"
 excerpt: "Let’s talk about the “bad months”… Those months when your revenue drops and you start to panic… That’s normal. We all go through those seasons. But you gotta be smart…"
-image: "../../assets/wp/2023/02/bad-months.png"
+image: "../../assets/covers/lets-talk-about-the-bad-months.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

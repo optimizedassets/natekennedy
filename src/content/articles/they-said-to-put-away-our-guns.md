@@ -2,7 +2,7 @@
 title: "They said to put away our guns…"
 date: "2023-02-21T11:55:52"
 excerpt: "They said to put away our guns… When the so-called “Chinese Spy Balloon” flew over NC, the sheriffs Begged locals to “Refrain From Taking ‘Pot Shots’ at Chinese Spy Balloon”…"
-image: "../../assets/wp/2023/02/They-said-to-put-away-our-guns….png"
+image: "../../assets/covers/they-said-to-put-away-our-guns.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

@@ -2,7 +2,7 @@
 title: "Where do you go for validation?"
 date: "2023-01-31T10:08:53"
 excerpt: "We all love to feel validated, right? We want to hear that we’re smart, successful and on the right track… That’s normal, but you have to be careful about WHO…"
-image: "../../assets/wp/2023/01/Where-do-you-go-for-validation.png"
+image: "../../assets/covers/where-do-you-go-for-validation.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

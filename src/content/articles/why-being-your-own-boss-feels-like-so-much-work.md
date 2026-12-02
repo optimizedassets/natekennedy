@@ -2,7 +2,7 @@
 title: "Why “being your own boss” feels like so much work"
 date: "2022-12-15T10:20:37"
 excerpt: "So you finally became your own boss… Now you’ve got more freedom, more money and a natural ability to lead your team…right? What’s that, you don’t? Damn — it’s almost…"
-image: "../../assets/wp/2022/12/766CB576-A9A0-4A60-BF63-99107992F857.png"
+image: "../../assets/covers/why-being-your-own-boss-feels-like-so-much-work.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

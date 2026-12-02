@@ -2,6 +2,7 @@
 title: "You Are Not Your Audience"
 date: "2022-04-21T10:20:21"
 excerpt: "You are not your audience! It’s a lesson I learned early and remind myself often. This week I have been reminded twice about it. There is no shortage of opinions…"
+image: "../../assets/covers/you-are-not-your-audience.jpg"
 section: "entrepeneurs"
 category: "Entrepeneurs"
 ---

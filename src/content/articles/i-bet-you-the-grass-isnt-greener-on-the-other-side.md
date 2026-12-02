@@ -2,7 +2,7 @@
 title: "I Bet You – The Grass Isn’t Greener On The Other Side"
 date: "2022-01-18T15:49:00"
 excerpt: "A couple things that I have learned over the years of being an entrepreneur is that most of us are always pushing the envelope on ideas and consistently searching for…"
-image: "../../assets/wp/2022/01/I-Bet-You-–-The-Grass-Isnt-Greener-On-The-Other-Side.png"
+image: "../../assets/covers/i-bet-you-the-grass-isnt-greener-on-the-other-side.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

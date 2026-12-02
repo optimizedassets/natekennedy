@@ -2,7 +2,7 @@
 title: "Want a 7-figure biz without hiring a massive team?"
 date: "2022-11-30T13:43:58"
 excerpt: "Does the thought of hiring dozens of staff and filling a massive office make you cringe? If it does — you’re not alone. Honestly, I’d rather walk across a bed…"
-image: "../../assets/wp/2022/11/4BD8492E-C9E8-44DA-A3BD-5DF251C3A071.png"
+image: "../../assets/covers/want-a-7-figure-biz-without-hiring-a-massive-team.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

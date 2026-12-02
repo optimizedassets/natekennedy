@@ -2,7 +2,7 @@
 title: "A simple method for generating more revenue"
 date: "2022-12-22T09:22:03"
 excerpt: "It’s called the C3 Method. Generating more revenue in your business doesn’t have to be complicated. Most times, though, we make it way harder than it needs to be… You…"
-image: "../../assets/wp/2022/12/A-simple-method-for-generating-more-revenue.png"
+image: "../../assets/covers/a-simple-method-for-generating-more-revenue.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

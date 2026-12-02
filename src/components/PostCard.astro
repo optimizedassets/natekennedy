@@ -9,8 +9,10 @@ interface Props {
   image?: ImageMetadata;
   verb: string;
   aspect?: string;
+  /** Hide the visible title when the image already shows it (kept for screen readers). */
+  hideTitle?: boolean;
 }
-const { href, title, excerpt, image, verb, aspect = '16 / 9' } = Astro.props;
+const { href, title, excerpt, image, verb, aspect = '16 / 9', hideTitle = false } = Astro.props;
 ---
 
 <a href={href} class="post-card">
@@ -18,7 +20,7 @@ const { href, title, excerpt, image, verb, aspect = '16 / 9' } = Astro.props;
     <Image src={image} alt="" widths={[400, 800]} sizes="(min-width: 1240px) 380px, (min-width: 720px) 45vw, 100vw" class="thumb" style={`aspect-ratio:${aspect}`} />
   )}
   <div class="body">
-    <span class="title balance">{title}</span>
+    <span class:list={hideTitle ? 'sr-only' : 'title balance'}>{title}</span>
     {excerpt && <span class="excerpt">{excerpt}</span>}
     <span class="verb">{verb} →</span>
   </div>

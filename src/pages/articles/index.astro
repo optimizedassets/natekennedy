@@ -12,7 +12,7 @@ const articles = await getArticles();
   <PageHero slot="hero" eyebrow="Articles" title="Insights & lessons" sub="Short, actionable lessons on marketing, money, and building a business that supports the life you want." />
   <section class="grid">
     {articles.map((a) => (
-      <PostCard href={articleUrl(a)} title={a.data.title} excerpt={a.data.excerpt} image={a.data.image} verb="Read" />
+      <PostCard href={articleUrl(a)} title={a.data.title} excerpt={a.data.excerpt} image={a.data.image} verb="Read" hideTitle />
     ))}
   </section>
   <NewsletterCTA />

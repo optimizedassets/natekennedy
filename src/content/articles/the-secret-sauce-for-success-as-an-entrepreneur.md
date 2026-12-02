@@ -2,7 +2,7 @@
 title: "The Secret Sauce for Success as an Entrepreneur"
 date: "2022-02-18T15:37:00"
 excerpt: "Simply put, they stay Focused. They stay focused on the end goal, the prize, the task, the desired result, the DREAM. They understand that with out focus they have chaos…"
-image: "../../assets/wp/2022/02/The-Secret-Sauce-for-Success-as-an-Entrepreneur.png"
+image: "../../assets/covers/the-secret-sauce-for-success-as-an-entrepreneur.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

@@ -2,7 +2,7 @@
 title: "Entrepreneurs Have More Options Than Ever"
 date: "2022-10-04T12:26:04"
 excerpt: "I’ve noticed business owners are becoming more intentional about opportunities they pursue. They are placing more weight on Lifestyle than Money. They want consistent cash flow (the amount depends on…"
-image: "../../assets/wp/2022/10/Entrepreneurs-Have-More-Options-Than-Ever.png"
+image: "../../assets/covers/entrepreneurs-have-more-options-than-ever.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

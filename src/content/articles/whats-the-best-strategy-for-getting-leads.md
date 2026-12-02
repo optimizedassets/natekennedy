@@ -2,7 +2,7 @@
 title: "What’s the best strategy for getting leads?"
 date: "2023-01-24T09:34:14"
 excerpt: "I get asked all the time, “what’s the best strategy for getting leads?” But here’s the problem with that question…there isn’t a “best” strategy… Facebook ads, Google ads, YouTube ads,…"
-image: "../../assets/wp/2023/01/When-my-success-lead-to-depression-2.png"
+image: "../../assets/covers/whats-the-best-strategy-for-getting-leads.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---

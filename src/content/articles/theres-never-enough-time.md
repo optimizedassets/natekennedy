@@ -2,7 +2,7 @@
 title: "“There’s never enough time…”"
 date: "2023-03-21T10:54:54"
 excerpt: "“There’s never enough time…” You ever catch yourself saying that? Well, you’re right – sorta… There is never enough time…if you don’t make time. You see, time feels like a…"
-image: "../../assets/wp/2023/03/bad-months-8.png"
+image: "../../assets/covers/theres-never-enough-time.jpg"
 section: "dailydose"
 category: "Daily Dose"
 ---
