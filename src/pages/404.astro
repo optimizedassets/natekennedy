@@ -1,0 +1,131 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import PostCard from '../components/PostCard.astro';
+import NewsletterCTA from '../components/NewsletterCTA.astro';
+import SignupForm from '../components/SignupForm.astro';
+import { articleUrl } from '../lib/content';
+import { external } from '../data/site';
+
+// Hand-picked articles to send lost visitors to.
+const picks = [
+  'the-oath-that-changed-my-business-forever',
+  'theres-never-enough-time',
+  'why-cant-you-have-it-all',
+  'the-problem-with-ready-fire-aim',
+];
+const articles = (await Promise.all(picks.map((id) => getEntry('articles', id)))).filter((a) => a !== undefined);
+
+// Video testimonials from optimizedassets.com/results.
+const testimonials = [
+  {
+    quote: 'He has given me the blueprint of what I need to do to achieve the online fitness goals that I set out for myself.',
+    name: 'Dan Go',
+    role: 'Dan Go Fitness',
+    video: 'https://www.youtube.com/watch?v=8ez_NUxYaJI',
+  },
+  {
+    quote: "Nate's been with our team and a part of our world now for the last couple years.",
+    name: 'Kent Clothier',
+    role: 'CEO, Real Estate Worldwide',
+    video: 'https://www.youtube.com/watch?v=HG5VWU2D7AA',
+  },
+  {
+    quote: "Ever since working with him, we've had thousands of leads, had hundreds of book sales, [and] hundreds of thousands of views on our videos.",
+    name: 'Jonathan Rivera',
+    role: 'Optimized Assets client',
+    video: 'https://www.youtube.com/watch?v=svjr591jTRI',
+  },
+];
+---
+
+<Base title="Page not found | Nate Kennedy" description="That page doesn't exist. Here are a few good places to start instead.">
+  <section slot="hero" class="dark">
+    <div class="container">
+      <Header />
+      <div class="hero">
+        <span class="eyebrow cyan">404 · Page not found</span>
+        <h1 class="display balance">This page took a <span class="cyan">wrong turn.</span></h1>
+        <p class="sub pretty">The link may be old, or the page has moved. While you're here, get <strong>Uncommon Advice</strong>, my weekly letter with actionable lessons on marketing, AI systems, and building a business that supports the life you want.</p>
+        <div class="hero-signup">
+          <SignupForm variant="hero" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="head">
+      <h2 class="display h2">Start with these</h2>
+      <span class="head-sub">A few of the lessons readers come back to most</span>
+    </div>
+    <div class="articles">
+      {articles.map((a) => (
+        <PostCard href={articleUrl(a)} title={a.data.title} excerpt={a.data.excerpt} image={a.data.image} verb="Read" />
+      ))}
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="head">
+      <h2 class="display h2">What clients say</h2>
+      <span class="head-sub">Leaders who've worked with my team at Optimized Assets</span>
+    </div>
+    <div class="quotes">
+      {testimonials.map((t) => (
+        <figure class="quote">
+          <span class="mark display" aria-hidden="true">“</span>
+          <blockquote class="pretty">{t.quote}</blockquote>
+          <figcaption>
+            <span class="name">{t.name}</span>
+            <span class="role">{t.role}</span>
+          </figcaption>
+          <a href={t.video} {...external} class="watch">Watch the video →</a>
+        </figure>
+      ))}
+    </div>
+  </section>
+
+  <NewsletterCTA />
+</Base>
+
+<style>
+  .hero {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 980px;
+    padding: 56px 0 80px;
+  }
+  h1 { font-size: clamp(48px, 6vw, 84px); line-height: 0.95; }
+  .sub { margin: 0; font-size: 18px; line-height: 1.6; color: var(--muted-dark); max-width: 640px; }
+  .sub strong { color: var(--white); }
+  .hero-signup { width: 100%; max-width: 540px; padding-top: 8px; }
+
+  .block { display: flex; flex-direction: column; gap: 28px; padding: 96px 0 0; }
+  .head { display: flex; flex-direction: column; gap: 8px; }
+  .head-sub { font-size: 16px; color: var(--muted); }
+
+  .articles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 1100px) { .articles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .articles { grid-template-columns: minmax(0, 1fr); } }
+
+  .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+  .quote {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .mark { font-size: 72px; line-height: 0.6; height: 32px; color: var(--blue); }
+  blockquote { margin: 0; font-size: 18px; line-height: 1.5; font-weight: 500; }
+  figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: auto; }
+  .name { font-weight: 700; font-size: 15px; }
+  .role { font-size: 14px; color: var(--muted); }
+  .watch { font-size: 14px; font-weight: 600; }
+</style>
