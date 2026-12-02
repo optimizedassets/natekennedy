@@ -11,7 +11,7 @@ category: "Daily Dose"
 <p>Then Roll into the closest Pub with my Laptop and Cell Phone, throw back a shot of whiskey, wash it down with an ice cold beer and get to work for my self again.</p>
 <p>The ONE problem &#8211; that would be a short Lived WIN and a I would have lost the war.</p>
 <p>The war to create something AMAZING &#8211; something that shapes a part of my LEGACY.</p>
-<p>About 2 years ago I started learning how to become a better leader of people, especially people that I was going to hire to work with me at <a href="http://optimizedassets.com/" target="_blank" rel="noopener">Optimized Assets</a>.</p>
+<p>About 2 years ago I started learning how to become a better leader of people, especially people that I was going to hire to work with me at <a href="http://optimizedassets.com/" target="_blank" rel="noopener noreferrer">Optimized Assets</a>.</p>
 <p>As a highly trained <strong>Lone Wolf Entrepreneur [LSE]</strong> it has been one of the more challenging things for me to do.  Most of my self-employed life it has been me and an assistant where I did 90% the work. That Past Season of my Life and it's simplicity is something that I often find myself fantasizing about.</p>
 <p>We move to new seasons for a reason and I chose the one I am in now.</p>
 <p>I knew entering this war, this new Season of my Life, I would be challenged to break out of my Introverted Shell. It would require me to be around people daily, more importantly trust them to believe in our vision and believe in themselves to do a great job.</p>

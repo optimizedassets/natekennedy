@@ -19,10 +19,10 @@ category: "Business"
 <h4><strong>Faith:</strong></h4>
 <p>I made a commitment to Jesus, because he is cool. <strong>I Believe</strong> and in 2016 I will be getting baptized at our church.  Even more exciting, is watching my kids believe.  Both of them like to say their prays at night and are the first to remind us if we happen to forget.</p>
 <h4>Family</h4>
-<p>My smart, beautiful wife and I were able to spend more quality time together this year, which is clearly my Love Language (<a href="http://www.amazon.com/Love-Languages-Secret-that-Lasts/dp/080241270X/" target="_blank" rel="noopener">great book recommendation by the way</a>).</p>
+<p>My smart, beautiful wife and I were able to spend more quality time together this year, which is clearly my Love Language (<a href="http://www.amazon.com/Love-Languages-Secret-that-Lasts/dp/080241270X/" target="_blank" rel="noopener noreferrer">great book recommendation by the way</a>).</p>
 <p>I was able to make all my kids events except two this year (one dance recital and one soccer game), when I was traveling.  Besides that I never once said&#8230;&#8221;Sorry, I can't make it &#8211; I have to work.&#8221;  One thing, I appreciate about my parents is they were always there and I want my kids to experience the same thing.</p>
 <h4>Fitness</h4>
-<p>I was able to workout and stay active 5-6 days per week.  2015 will be remembered as the year of bulking for me :).  This year will be the year of Peak Performance and it's why I signed up for this crazy <a href="https://sealfit.com/sealfit-events/20x-challenge/" target="_blank" rel="noopener">SealFit Challenge</a> in March.</p>
+<p>I was able to workout and stay active 5-6 days per week.  2015 will be remembered as the year of bulking for me :).  This year will be the year of Peak Performance and it's why I signed up for this crazy <a href="https://sealfit.com/sealfit-events/20x-challenge/" target="_blank" rel="noopener noreferrer">SealFit Challenge</a> in March.</p>
 <h4>Finances</h4>
 <p>As for Finances, it was a great year.  We hit every single milestone we set as a family and I set as a business.  The business success was a direct result of Entrepreneurial FOCUS, which is a whole different post for another day.</p>
 <h3>So until then, I leave you with you this&#8230;</h3>

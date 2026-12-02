@@ -33,6 +33,6 @@ category: "Newsletters"
 </ul>
 <p>For example, if your newsletter is about healthy cooking, you could share easy recipes or tips for saving time in the kitchen. Add your own stories about how you use these tips in your life to make it more relatable. </p>
 <p>And then say… &#8220;If you liked this recipe you should checkout my book&#8221; Starting a newsletter might seem like a lot of work, but if you focus on these three things… getting readers, choosing a good platform, and writing great emails you can build something amazing.</p>
-<p>So if you aren't using a newsletter or maximizing the one you have then checkout my <a href="https://go.newsletterempire.com/newbook" target="_blank" rel="noreferrer noopener">Newsletter Empire book</a>.</p>
+<p>So if you aren't using a newsletter or maximizing the one you have then checkout my <a href="https://go.newsletterempire.com/newbook" target="_blank" rel="noopener noreferrer">Newsletter Empire book</a>.</p>
 <p>It Reveals How to Rapidly Grow a Highly Engaged Email List And Have Advertisers Lined Up To Pay You.</p>
-<a href="https://go.newsletterempire.com/newbook" target="_blank" rel="noreferrer noopener">Grab A Copy Today</a>
+<a href="https://go.newsletterempire.com/newbook" target="_blank" rel="noopener noreferrer">Grab A Copy Today</a>

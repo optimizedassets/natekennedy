@@ -4,7 +4,7 @@ import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import SignupForm from '../components/SignupForm.astro';
 import NewsletterCTA from '../components/NewsletterCTA.astro';
-import { companies, book } from '../data/site';
+import { companies, book, external } from '../data/site';
 import { getEpisodes, getArticles, episodeUrl, articleUrl } from '../lib/content';
 import nate from '../assets/nate.jpg';
 import bookCover from '../assets/book-cover.jpg';
@@ -55,7 +55,7 @@ const contentTabs = [
     </div>
     <div class="cards">
       {companies.map((c) => (
-        <a href={c.url} class="card">
+        <a href={c.url} {...external} class="card">
           <div class="card-body">
             <Image src={c.logo} alt={`${c.name} logo`} height={c.logoHeight} densities={[1, 2]} style={`height:${c.logoHeight}px`} class="card-logo" />
             <span class="display card-name">{c.name}</span>
@@ -75,7 +75,7 @@ const contentTabs = [
       <span class="eyebrow book-eyebrow">The book</span>
       <h2 class="display book-title">{book.title}</h2>
       <p class="book-blurb pretty">{book.blurb}</p>
-      <a href={book.url} target="_blank" rel="noopener noreferrer" class="btn btn-ink">Get the book →</a>
+      <a href={book.url} {...external} class="btn btn-ink">Get the book →</a>
     </div>
   </section>
 

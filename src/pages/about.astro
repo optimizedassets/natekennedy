@@ -3,7 +3,7 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import NewsletterCTA from '../components/NewsletterCTA.astro';
-import { socials, companies, external } from '../data/site';
+import { socials, companies, external, uncommonAdviceUrl } from '../data/site';
 import nate from '../assets/nate.jpg';
 
 const oaUrl = companies.find((c) => c.name === 'Optimized Assets')!.url;
@@ -59,7 +59,7 @@ const biUrl = companies.find((c) => c.name === 'Better Inbound')!.url;
       <p>Their marketing was working fine, but everything after the lead came in was broken.</p>
       <p>At the same time, I was using AI inside my own businesses and watching work that used to take an entire team get handled by a few agents and a few talented people.</p>
       <p>So I decided to stop selling more marketing and build the whole system instead.</p>
-      <p>That's <a href={biUrl}>Better Inbound</a>, a division of <a href={oaUrl}>Optimized Assets</a> based in Davidson, North Carolina.</p>
+      <p>That's <a href={biUrl} {...external}>Better Inbound</a>, a division of <a href={oaUrl} {...external}>Optimized Assets</a> based in Davidson, North Carolina.</p>
       <p>We connect a local service business's marketing, phones and follow-up into one system, so every lead gets answered in seconds, booked on the calendar, and followed up with until the job is won.</p>
       <p class="em">Most businesses are using AI to do more marketing. We're using it to make their marketing produce more business.</p>
       <p>I'm building it in public, the wins and the losses, because I think founders learn more from watching the real thing than from another list of tips.</p>
@@ -84,8 +84,8 @@ const biUrl = companies.find((c) => c.name === 'Better Inbound')!.url;
 
     <div class="sec">
       <h2 class="display h2">Where to find me</h2>
-      <p>I write about building a business with AI, and the life around it, on <a href={socials.linkedin} {...external}>LinkedIn</a> and <a href={socials.x} {...external}>X</a>, with a new video on <a href={socials.youtube} {...external}>YouTube</a> each week. I also write the <a href="#signup">Uncommon Advice</a> newsletter.</p>
-      <p>If you run a local service business and want to know where your leads are going, that's what we do at <a href={biUrl}>Better Inbound</a>.</p>
+      <p>I write about building a business with AI, and the life around it, on <a href={socials.linkedin} {...external}>LinkedIn</a> and <a href={socials.x} {...external}>X</a>, with a new video on <a href={socials.youtube} {...external}>YouTube</a> each week. I also write the <a href={uncommonAdviceUrl} {...external}>Uncommon Advice</a> newsletter.</p>
+      <p>If you run a local service business and want to know where your leads are going, that's what we do at <a href={biUrl} {...external}>Better Inbound</a>.</p>
     </div>
   </article>
 

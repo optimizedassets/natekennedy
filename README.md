@@ -24,7 +24,6 @@ npm run build    # Vercel output in .vercel/output/
 
 ## Deploying
 Hosted on Vercel with `@astrojs/vercel`. Pages are static; only `/api/subscribe` runs as a function. In the Vercel project use the **Astro** framework preset and leave Output Directory unset.
-- **Company URLs:** Optimized Assets and Better Inbound links are `#` in `src/data/site.ts`.
 - **Privacy / Terms:** copied as-is from the old site (last updated 2016). They name old products and don't mention beehiiv; worth a legal refresh.
 
 ## Content from the old WordPress site

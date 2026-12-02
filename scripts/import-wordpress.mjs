@@ -60,6 +60,11 @@ function clean(html) {
   // Absolute site links → root-relative so they stay on the new site.
   h = h.replace(UPLOAD_RE, '$1');
   h = h.replace(/https?:\/\/(?:www\.)?natekennedy\.com\//g, '/');
+  // Links to other sites open in a new tab.
+  h = h.replace(/<a\s([^>]*?)href="(https?:\/\/[^"]+)"([^>]*)>/g, (_, pre, url, post) => {
+    const rest = `${pre}${post}`.replace(/\s*(?:target|rel)="[^"]*"/g, '').trim();
+    return `<a href="${url}" target="_blank" rel="noopener noreferrer"${rest ? ' ' + rest : ''}>`;
+  });
   // One raw HTML block: no indentation (code blocks) and no blank lines
   // (which would end the block and let Markdown re-wrap text).
   return h.split('\n').map((l) => l.trim()).filter(Boolean).join('\n') + '\n';

@@ -13,21 +13,22 @@ export const socials = {
   tiktok: `https://www.tiktok.com/@${handle}`,
 };
 
-// Social links open in a new tab.
+export const uncommonAdviceUrl = 'https://www.uncommonadvice.co/';
+
+// Links to other sites open in a new tab.
 export const external = { target: '_blank', rel: 'noopener noreferrer' } as const;
 
-// TODO: real company URLs (TBD in the design handoff).
 export const companies = [
   {
     name: 'Optimized Assets',
-    url: '#',
+    url: 'https://www.optimizedassets.com/',
     logo: oaLogo,
     logoHeight: 52,
     desc: 'Hire an AI-Native Fractional Growth CMO that brings senior growth leadership and the campaigns to make it work.',
   },
   {
     name: 'Better Inbound',
-    url: '#',
+    url: 'https://betterinbound.ai/',
     logo: biLogo,
     logoHeight: 40,
     desc: 'The Agentic Customer Acquisition platform for service companies that want to book better appointments.',
