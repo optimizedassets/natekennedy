@@ -55,19 +55,19 @@ export const guestAppearances = [
   },
   {
     show: 'The Real Brad Lea Podcast',
-    title: 'The Marketing Doctor',
+    title: 'Audience Ownership Is Your Moat',
     url: 'https://podcasts.apple.com/gb/podcast/nate-kennedy-the-marketing-doctor-episode-475-with/id1260808808?i=1000561570483',
     cover: droppingBombs,
   },
   {
     show: 'The Casey Adams Show',
-    title: 'Building and Selling Seven Different Online Businesses',
+    title: 'Becoming The Fractional CMO',
     url: 'https://podcasts.apple.com/us/podcast/nate-kennedy-building-and-selling-seven-different/id1328795944?i=1000569692518',
     cover: caseyAdams,
   },
   {
     show: 'Save to Zero',
-    title: 'Implementing AI',
+    title: 'Implementing AI For Business Owners',
     url: 'https://podcasts.apple.com/gb/podcast/implementing-ai-with-nate-kennedy/id1895024430?i=1000802446771',
     cover: saveToZero,
   },
