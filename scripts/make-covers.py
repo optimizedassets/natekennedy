@@ -22,13 +22,12 @@ W, H = 1600, 900
 INK = (6, 19, 28)
 INK2 = (14, 32, 45)
 CYAN = (128, 218, 255)
-BLUE = (29, 144, 255)
 WHITE = (255, 255, 255)
 
 LEFT = 110
 MAX_W = W - LEFT - 420  # keep clear of the stripes on the right
 BOTTOM = H - 120
-MAX_TEXT_H = 520  # room between the logo/eyebrow and the bottom margin
+MAX_TEXT_H = 560  # room between the logo and the bottom margin
 
 # Hand-set line breaks and highlights: lists of lines of (text, highlighted).
 OVERRIDES = {
@@ -127,12 +126,10 @@ def make(slug, title):
     d.text((mx + 7 + (74 - tw) / 2, my + 9), "NK", font=bebas(44), fill=INK)
     d.text((mx + 104, my + 8), "NATE KENNEDY", font=bebas(52), fill=WHITE)
 
-    # Headline, bottom aligned, with the eyebrow above it.
+    # Headline, bottom aligned.
     f = bebas(size)
     lh = size * 0.92
-    top = BOTTOM - lh * len(lines)
-    d.text((LEFT + 2, top - 58), "UNCOMMON ADVICE", font=bebas(38), fill=BLUE)
-    y = top
+    y = BOTTOM - lh * len(lines)
     for ln in lines:
         x = LEFT
         for text, hi in ln:
