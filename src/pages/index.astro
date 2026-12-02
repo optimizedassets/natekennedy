@@ -4,7 +4,7 @@ import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import SignupForm from '../components/SignupForm.astro';
 import NewsletterCTA from '../components/NewsletterCTA.astro';
-import { companies, book, external } from '../data/site';
+import { companies, book, external, guestAppearances } from '../data/site';
 import { getEpisodes, getArticles, episodeUrl, articleUrl } from '../lib/content';
 import nate from '../assets/nate.jpg';
 import bookCover from '../assets/book-cover.jpg';
@@ -76,6 +76,25 @@ const contentTabs = [
       <h2 class="display book-title">{book.title}</h2>
       <p class="book-blurb pretty">{book.blurb}</p>
       <a href={book.url} {...external} class="btn btn-ink">Get the book →</a>
+    </div>
+  </section>
+
+  <section id="featured" class="featured">
+    <div class="work-head">
+      <h2 class="display h2">Featured on</h2>
+      <span class="sub">Podcasts I've been a guest on</span>
+    </div>
+    <div class="guest-grid">
+      {guestAppearances.map((g) => (
+        <a href={g.url} {...external} class="guest">
+          <Image src={g.cover} alt={`${g.show} cover`} width={300} densities={[1, 2]} class="guest-cover" />
+          <div class="guest-body">
+            <span class="guest-show">{g.show}</span>
+            <span class="guest-title pretty">{g.title}</span>
+            <span class="guest-verb">Listen →</span>
+          </div>
+        </a>
+      ))}
     </div>
   </section>
 
@@ -207,6 +226,34 @@ const contentTabs = [
   .book-eyebrow { font-weight: 700; letter-spacing: 0.12em; color: var(--blue); }
   .book-title { font-size: clamp(52px, 6vw, 80px); }
   .book-blurb { margin: 0; font-size: 18px; line-height: 1.6; color: var(--body); max-width: 480px; }
+
+  /* Featured on */
+  .featured { display: flex; flex-direction: column; gap: 28px; padding: 96px 0 0; }
+  .guest-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 960px) { .guest-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .guest {
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--surface);
+    color: var(--ink);
+    text-decoration: none;
+    transition: background-color var(--ease);
+  }
+  .guest:hover { background: var(--cyan); color: var(--ink); }
+  .guest-cover { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; }
+  .guest-body { display: flex; flex-direction: column; gap: 8px; flex: 1; padding: 20px 20px 22px; }
+  .guest-show { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue); }
+  .guest:hover .guest-show { color: var(--ink); }
+  .guest-title { font-size: 18px; font-weight: 600; line-height: 1.35; }
+  .guest-verb { margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 600; }
+  @media (max-width: 480px) {
+    .guest-grid { gap: 12px; }
+    .guest-body { padding: 14px 14px 16px; gap: 6px; }
+    .guest-show { font-size: 10px; letter-spacing: 0.08em; }
+    .guest-title { font-size: 15px; }
+  }
 
   /* Content */
   .content {
