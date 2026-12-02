@@ -110,12 +110,12 @@ const biUrl = companies.find((c) => c.name === 'Better Inbound')!.url;
     border-radius: 10px;
   }
   .headline { flex: 3 1 420px; }
-  h1 { font-size: clamp(48px, 6vw, 84px); line-height: 0.95; color: var(--white); }
+  h1 { font-size: clamp(36px, 4.5vw, 63px); line-height: 0.95; color: var(--white); }
 
   /* Below this width the photo stacks above the headline: center both. */
   @media (max-width: 760px) {
     .hero { flex-direction: column; justify-content: center; text-align: center; gap: 40px; }
-    figure { flex: none; width: 100%; max-width: 320px; }
+    figure { flex: none; width: 100%; max-width: 240px; }
     .headline { flex: none; }
   }
 
