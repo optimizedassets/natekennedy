@@ -24,6 +24,8 @@ const isHero = variant === 'hero';
 
 <style>
   form { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
+  /* display: flex would otherwise override the hidden attribute. */
+  form[hidden] { display: none; }
   /* Input takes nearly all spare room when side by side; once the button
      wraps onto its own line it grows to full width. */
   input {
