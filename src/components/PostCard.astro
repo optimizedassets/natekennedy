@@ -1,0 +1,51 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  href: string;
+  title: string;
+  excerpt?: string;
+  image?: ImageMetadata;
+  verb: string;
+  aspect?: string;
+}
+const { href, title, excerpt, image, verb, aspect = '16 / 9' } = Astro.props;
+---
+
+<a href={href} class="post-card">
+  {image && (
+    <Image src={image} alt="" widths={[400, 800]} sizes="(min-width: 1240px) 380px, (min-width: 720px) 45vw, 100vw" class="thumb" style={`aspect-ratio:${aspect}`} />
+  )}
+  <div class="body">
+    <span class="title balance">{title}</span>
+    {excerpt && <span class="excerpt">{excerpt}</span>}
+    <span class="verb">{verb} →</span>
+  </div>
+</a>
+
+<style>
+  .post-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink);
+    text-decoration: none;
+    overflow: hidden;
+  }
+  .post-card:hover { background: var(--cyan); color: var(--ink); }
+  .thumb { width: 100%; height: auto; object-fit: cover; }
+  .body { display: flex; flex-direction: column; gap: 10px; padding: 24px; flex: 1; }
+  .title { font-family: var(--font-display); font-size: 32px; line-height: 1; letter-spacing: 0.01em; }
+  .excerpt {
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--body);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .verb { margin-top: auto; padding-top: 6px; font-size: 14px; font-weight: 600; }
+</style>

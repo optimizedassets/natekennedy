@@ -1,0 +1,266 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import SignupForm from '../components/SignupForm.astro';
+import NewsletterCTA from '../components/NewsletterCTA.astro';
+import { companies, book } from '../data/site';
+import { getEpisodes, getArticles, episodeUrl, articleUrl } from '../lib/content';
+import nate from '../assets/nate.jpg';
+import bookCover from '../assets/book-cover.jpg';
+
+const pad = (n: number) => String(n + 1).padStart(2, '0');
+
+const contentTabs = [
+  {
+    label: 'Podcast',
+    verb: 'Listen',
+    allUrl: '/podcast',
+    allLabel: 'All episodes',
+    items: (await getEpisodes()).slice(0, 4).map((e) => ({ title: e.data.title, url: episodeUrl(e) })),
+  },
+  {
+    label: 'Insights',
+    verb: 'Read',
+    allUrl: '/articles',
+    allLabel: 'All insights',
+    items: (await getArticles()).slice(0, 4).map((a) => ({ title: a.data.title, url: articleUrl(a) })),
+  },
+];
+---
+
+<Base
+  title="Nate Kennedy | Uncommon Advice for business owners"
+  description="Uncommon Advice & frameworks to help you win in business. A weekly letter on marketing, AI systems, and building a business that supports the life you want."
+>
+  <section slot="hero" class="dark">
+    <div class="container">
+      <Header />
+      <div id="top" class="hero">
+        <Image src={nate} alt="Nate Kennedy" width={264} height={264} class="avatar" loading="eager" fetchpriority="high" />
+        <span class="eyebrow cyan">Builder · Operator · Marketer</span>
+        <h1 class="display balance">Uncommon Advice &amp; frameworks to help you <span class="cyan">win in business.</span></h1>
+        <p class="lede pretty">I write a weekly letter called <strong>Uncommon Advice</strong>. Actionable lessons on marketing, AI systems, and building a business that supports the life you want.</p>
+        <div id="signup" class="hero-signup">
+          <SignupForm variant="hero" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="work">
+    <div class="work-head">
+      <h2 class="display h2">Work with my team</h2>
+      <span class="sub">Companies I own and operate</span>
+    </div>
+    <div class="cards">
+      {companies.map((c) => (
+        <a href={c.url} class="card">
+          <div class="card-body">
+            <Image src={c.logo} alt={`${c.name} logo`} height={c.logoHeight} densities={[1, 2]} style={`height:${c.logoHeight}px`} class="card-logo" />
+            <span class="display card-name">{c.name}</span>
+            <span class="card-desc">{c.desc}</span>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section id="book" class="book panel">
+    <div class="cover">
+      <Image src={bookCover} alt="All Gas, No Brakes by Nate Kennedy, book cover" width={300} densities={[1, 2]} class="cover-img" />
+    </div>
+    <div class="book-body">
+      <span class="eyebrow book-eyebrow">The book</span>
+      <h2 class="display book-title">{book.title}</h2>
+      <p class="book-blurb pretty">{book.blurb}</p>
+      <a href={book.url} target="_blank" rel="noopener noreferrer" class="btn btn-ink">Get the book →</a>
+    </div>
+  </section>
+
+  <section id="content" class="content">
+    <div class="content-side">
+      <h2 class="display content-title">Latest from <span class="blue">Nate</span></h2>
+      <div class="tabs" role="tablist" aria-label="Latest content">
+        {contentTabs.map((t, i) => (
+          <button
+            type="button"
+            role="tab"
+            id={`tab-${i}`}
+            aria-controls={`panel-${i}`}
+            aria-selected={i === 0 ? 'true' : 'false'}
+            tabindex={i === 0 ? 0 : -1}
+            data-tab={i}
+          >{t.label}</button>
+        ))}
+      </div>
+      {contentTabs.map((t, i) => (
+        <a href={t.allUrl} class="all-link" data-all={i} hidden={i !== 0}>{t.allLabel} →</a>
+      ))}
+    </div>
+    <div class="content-list">
+      {contentTabs.map((t, i) => (
+        <div role="tabpanel" id={`panel-${i}`} aria-labelledby={`tab-${i}`} hidden={i !== 0}>
+          {t.items.map((it, n) => (
+            <a href={it.url} class="row">
+              <span class="display num">{pad(n)}</span>
+              <span class="row-title pretty">{it.title}</span>
+              <span class="verb">{t.verb} →</span>
+            </a>
+          ))}
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <NewsletterCTA />
+</Base>
+
+<script>
+  const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
+  const select = (i: number) => {
+    tabs.forEach((tab, j) => {
+      const on = i === j;
+      tab.setAttribute('aria-selected', String(on));
+      tab.tabIndex = on ? 0 : -1;
+      document.getElementById(`panel-${j}`)!.hidden = !on;
+      document.querySelector<HTMLElement>(`[data-all="${j}"]`)!.hidden = !on;
+    });
+  };
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(i));
+    tab.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const next = (i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+      select(next);
+      tabs[next].focus();
+    });
+  });
+</script>
+
+<style>
+  /* Hero */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 28px;
+    padding: 56px 0 96px;
+  }
+  .avatar {
+    width: 132px;
+    height: 132px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center top;
+    box-shadow: 0 0 0 6px var(--ink), 0 0 0 8px var(--cyan);
+  }
+  h1 { max-width: 980px; font-size: clamp(64px, 8vw, 120px); }
+  .lede { margin: 0; font-size: 18px; line-height: 1.6; color: var(--muted-dark); max-width: 580px; }
+  .lede strong { color: var(--white); }
+  .hero-signup { width: 100%; max-width: 540px; }
+
+  /* Work */
+  .work { display: flex; flex-direction: column; gap: 28px; padding: 96px 0 0; }
+  .work-head { display: flex; flex-direction: column; gap: 8px; }
+  .sub { font-size: 16px; color: var(--muted); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    padding: 32px;
+    min-height: 160px;
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .card:hover { background: var(--cyan); color: var(--ink); }
+  .card-body { display: flex; flex-direction: column; gap: 10px; }
+  .card-logo { width: auto; max-width: 100%; align-self: flex-start; mix-blend-mode: multiply; }
+  .card-name { font-size: 44px; line-height: 0.95; }
+  .card-desc { font-size: 15px; line-height: 1.5; color: var(--body); max-width: 340px; }
+  .arrow { font-size: 28px; line-height: 1; }
+
+  /* Book */
+  .book {
+    margin: 96px 0 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 48px 64px;
+    align-items: center;
+    background: var(--surface);
+  }
+  .cover {
+    justify-self: center;
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 2 / 3;
+    box-shadow: 0 24px 48px rgba(6, 19, 28, 0.22);
+  }
+  .cover-img { width: 100%; height: 100%; object-fit: cover; }
+  .book-body { display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
+  .book-eyebrow { font-weight: 700; letter-spacing: 0.12em; color: var(--blue); }
+  .book-title { font-size: clamp(52px, 6vw, 80px); }
+  .book-blurb { margin: 0; font-size: 18px; line-height: 1.6; color: var(--body); max-width: 480px; }
+
+  /* Content */
+  .content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+    gap: 56px;
+    padding: 96px 0 0;
+    align-items: start;
+  }
+  .content-side { display: flex; flex-direction: column; gap: 24px; max-width: 380px; }
+  .content-title { font-size: 64px; }
+  .tabs {
+    display: flex;
+    gap: 6px;
+    padding: 4px;
+    background: var(--surface);
+    border-radius: 8px;
+    align-self: flex-start;
+  }
+  .tabs button {
+    border: 0;
+    cursor: pointer;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    background: transparent;
+    color: var(--ink);
+    transition: background-color var(--ease), color var(--ease);
+  }
+  .tabs button[aria-selected='true'] { background: var(--ink); color: var(--white); }
+  .all-link { font-size: 15px; font-weight: 600; }
+  .content-list { display: flex; flex-direction: column; grid-column: span 2; min-width: 0; }
+  @media (max-width: 1047px) {
+    .content-list { grid-column: auto; }
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 72px minmax(0, 1fr) auto;
+    gap: 20px;
+    align-items: center;
+    padding: 24px 0;
+    border-top: 1px solid var(--hairline);
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .row:hover { color: var(--blue); }
+  .num { font-size: 48px; line-height: 1; color: var(--cyan); }
+  .row-title { font-size: 20px; font-weight: 600; line-height: 1.35; }
+  .verb { font-size: 14px; font-weight: 600; color: var(--muted); }
+  @media (max-width: 520px) {
+    .row { grid-template-columns: 48px minmax(0, 1fr); }
+    .num { font-size: 36px; }
+    .verb { display: none; }
+  }
+</style>

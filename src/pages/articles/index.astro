@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import PostCard from '../../components/PostCard.astro';
+import NewsletterCTA from '../../components/NewsletterCTA.astro';
+import { getArticles, articleUrl } from '../../lib/content';
+
+const articles = await getArticles();
+---
+
+<Base title="Articles | Nate Kennedy" description="Short, actionable lessons from Nate Kennedy on marketing, money, and building a business.">
+  <PageHero slot="hero" eyebrow="Articles" title="Insights & lessons" sub="Short, actionable lessons on marketing, money, and building a business that supports the life you want." />
+  <section class="grid">
+    {articles.map((a) => (
+      <PostCard href={articleUrl(a)} title={a.data.title} excerpt={a.data.excerpt} image={a.data.image} verb="Read" />
+    ))}
+  </section>
+  <NewsletterCTA />
+</Base>
+
+<style>
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+    gap: 16px;
+    padding: 96px 0 0;
+  }
+</style>

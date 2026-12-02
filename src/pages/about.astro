@@ -1,0 +1,139 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import NewsletterCTA from '../components/NewsletterCTA.astro';
+import { socials, companies, external } from '../data/site';
+import nate from '../assets/nate.jpg';
+
+const oaUrl = companies.find((c) => c.name === 'Optimized Assets')!.url;
+const biUrl = companies.find((c) => c.name === 'Better Inbound')!.url;
+---
+
+<Base
+  title="About Nate Kennedy"
+  description="I've spent 21+ years helping businesses turn attention into customers. These days I'm building the system that does it for them."
+>
+  <section slot="hero" class="dark">
+    <div class="container">
+      <Header active="about" />
+      <div class="hero">
+        <figure>
+          <Image src={nate} alt="Nate Kennedy" width={640} height={800} loading="eager" fetchpriority="high" />
+        </figure>
+        <div class="headline">
+          <h1 class="display balance">I've spent 21+ years helping businesses turn attention into customers. These days I'm building the system that does it for them.</h1>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <article class="story">
+    <div class="sec">
+      <p class="em">I'm Nate Kennedy.</p>
+      <p>I started in marketing back in 2006, before most people were calling it "inbound."</p>
+      <p>That year I started Optimized Assets, and it's still running today.</p>
+      <p>Along the way, I've built and sold multiple businesses and grown a portfolio of newsletters past 3 million subscribers.</p>
+      <p>Through the agency, we managed marketing for more than 120 gyms around the world and worked with over 100 local investors.</p>
+      <p>For years I've also served as Fractional CMO to multiple 8-figure companies.</p>
+      <p>And I've trained more than 2,000 business owners on my marketing frameworks.</p>
+      <p>I also lost it all back in 2008 and had to rebuild from scratch.</p>
+      <p>I don't love telling that part, but it taught me more than any win did.</p>
+      <p>My ability to make money was fine, but I had built everything on one channel, and when it disappeared, so did everything else.</p>
+      <p class="em">I've built differently ever since.</p>
+    </div>
+
+    <div class="sec">
+      <h2 class="display h2">What I've learned in 21+ years</h2>
+      <p>We've gone from direct mail to Google Ads, Facebook Ads, funnels, automation and now AI agents.</p>
+      <p>Every few years there's a new tool that everyone swears will change everything.</p>
+      <p>Some of them change how we reach customers, but none of them have changed why people become customers.</p>
+      <p>People still buy from businesses they trust, they still want someone who understands their problem, and the business that responds first usually wins.</p>
+      <p class="em">What I know is this... the businesses that win understand their customers, earn their trust, and deliver on their promises.</p>
+    </div>
+
+    <div class="sec">
+      <h2 class="display h2">What I'm building now</h2>
+      <p>For years I watched good businesses spend thousands of dollars getting someone interested, then lose them because nobody answered the phone or followed up.</p>
+      <p>Then they'd turn around and ask for more leads.</p>
+      <p>Their marketing was working fine, but everything after the lead came in was broken.</p>
+      <p>At the same time, I was using AI inside my own businesses and watching work that used to take an entire team get handled by a few agents and a few talented people.</p>
+      <p>So I decided to stop selling more marketing and build the whole system instead.</p>
+      <p>That's <a href={biUrl}>Better Inbound</a>, a division of <a href={oaUrl}>Optimized Assets</a> based in Davidson, North Carolina.</p>
+      <p>We connect a local service business's marketing, phones and follow-up into one system, so every lead gets answered in seconds, booked on the calendar, and followed up with until the job is won.</p>
+      <p class="em">Most businesses are using AI to do more marketing. We're using it to make their marketing produce more business.</p>
+      <p>I'm building it in public, the wins and the losses, because I think founders learn more from watching the real thing than from another list of tips.</p>
+    </div>
+
+    <div class="sec">
+      <h2 class="display h2">Why it matters to me</h2>
+      <p>For a long time, I was "half there."</p>
+      <p>I'd be at a family event with my body in the room and my head in emails, campaigns and stats.</p>
+      <p>Today the AI agents I've trained on my own frameworks handle most of that repetitive work, and I get to actually be there.</p>
+      <p>That's the part I care about most, for me and for every owner we work with.</p>
+      <p class="em">The goal isn't to build a business that needs more of you. It's to build one that gives you more of your life back.</p>
+    </div>
+
+    <div class="sec">
+      <h2 class="display h2">Outside of work</h2>
+      <p>I'm married to Susan, and together with our kids, Caden and Lydia, we're the Kennedy Crew.</p>
+      <p>For years I coached many of Caden's teams, until I finally hung up the whistle so I could just be Dad on the sideline cheering him on.</p>
+      <p>These days you'll usually find us at one of Caden's games or Lydia's horse shows, and on Saturdays I'm working on house projects, getting a workout in, or on a date night with Susan.</p>
+      <p>I'm fortunate in life, and I thank God for it every day.</p>
+    </div>
+
+    <div class="sec">
+      <h2 class="display h2">Where to find me</h2>
+      <p>I write about building a business with AI, and the life around it, on <a href={socials.linkedin} {...external}>LinkedIn</a> and <a href={socials.x} {...external}>X</a>, with a new video on <a href={socials.youtube} {...external}>YouTube</a> each week. I also write the <a href="#signup">Uncommon Advice</a> newsletter.</p>
+      <p>If you run a local service business and want to know where your leads are going, that's what we do at <a href={biUrl}>Better Inbound</a>.</p>
+    </div>
+  </article>
+
+  <NewsletterCTA id="signup" />
+</Base>
+
+<style>
+  .hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 56px;
+    align-items: center;
+    padding: 56px 0 96px;
+  }
+  figure { margin: 0; flex: 1 1 220px; max-width: 320px; }
+  figure :global(img) {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 10px;
+  }
+  .headline { flex: 3 1 420px; }
+  h1 { font-size: clamp(48px, 6vw, 84px); line-height: 0.95; color: var(--white); }
+
+  /* Below this width the photo stacks above the headline: center both. */
+  @media (max-width: 760px) {
+    .hero { flex-direction: column; justify-content: center; text-align: center; gap: 40px; }
+    figure { flex: none; width: 100%; max-width: 320px; }
+    .headline { flex: none; }
+  }
+
+  .story {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 96px 0 0;
+    font-size: 19px;
+    line-height: 1.7;
+    color: var(--body);
+  }
+  .sec { display: flex; flex-direction: column; gap: 20px; }
+  .sec p { margin: 0; text-wrap: pretty; }
+  .sec h2 { margin: 0 0 8px; color: var(--ink); }
+  .em { font-weight: 600; color: var(--ink); }
+  .story a { text-decoration-color: var(--cyan); text-decoration-thickness: 2px; }
+  :global(html) { scroll-behavior: smooth; }
+</style>

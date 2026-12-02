@@ -1,0 +1,28 @@
+---
+interface Props {
+  variant: 'header' | 'footer';
+}
+const { variant } = Astro.props;
+---
+
+<span class:list={['logo', variant]}>
+  <span class="tile" aria-hidden="true"><span>NK</span></span>
+  <span class="word">Nate Kennedy</span>
+</span>
+
+<style>
+  .logo { display: flex; align-items: center; font-family: var(--font-display); font-weight: 400; }
+  .tile { display: grid; place-items: center; transform: skewX(-14deg); }
+  .tile span { transform: skewX(14deg); line-height: 1; }
+  .word { letter-spacing: 0.03em; line-height: 1; }
+
+  .header { gap: 10px; }
+  .header .tile { width: 46px; height: 38px; margin: 0 4px; background: var(--cyan); }
+  .header .tile span { color: var(--ink); font-size: 26px; padding-top: 3px; }
+  .header .word { font-size: 32px; padding-top: 3px; color: var(--white); }
+
+  .footer { gap: 12px; }
+  .footer .tile { width: 64px; height: 54px; margin: 0 6px; background: var(--ink); }
+  .footer .tile span { color: var(--cyan); font-size: 38px; padding-top: 4px; }
+  .footer .word { font-size: 48px; padding-top: 4px; color: var(--ink); }
+</style>

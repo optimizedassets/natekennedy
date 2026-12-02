@@ -1,0 +1,26 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+
+// Privacy, Terms (src/content/legal)
+export async function getStaticPaths() {
+  const pages = await getCollection('legal');
+  return pages.map((entry) => ({ params: { page: entry.id }, props: { entry } }));
+}
+
+interface Props {
+  entry: CollectionEntry<'legal'>;
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<Base title={`${entry.data.title} | Nate Kennedy`} description={`${entry.data.title} for natekennedy.com`}>
+  <PageHero slot="hero" title={entry.data.title} />
+  <div class="prose legal"><Content /></div>
+</Base>
+
+<style>
+  .legal { padding-top: 96px; font-size: 17px; }
+</style>

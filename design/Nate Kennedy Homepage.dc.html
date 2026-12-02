@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<script src="./image-slot.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Anton&family=Oswald:wght@500;600&family=Inter:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Instrument+Serif&family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Outfit:wght@600&family=Lato:wght@400;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#06131c;font-family:var(--nk-b,Inter),system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+a:hover{color:#1D90FF}
+input::placeholder{color:#8a96a0}
+</style>
+</helmet>
+<div style="font-family:var(--nk-b,Inter),system-ui,sans-serif">
+  <section style="background:#06131c;color:#fff;overflow:hidden;position:relative">
+    <sc-if value="{{ heroBg }}" hint-placeholder-val="{{ false }}">
+      <img src="assets/nate.jpg" alt="" style="position:absolute;right:0;top:0;height:100%;width:62%;object-fit:cover;object-position:center top;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 45%);mask-image:linear-gradient(to right,transparent 0%,#000 45%)">
+    </sc-if>
+    <div style="max-width:1240px;margin:0 auto;padding:0 32px;position:relative">
+      <header style="display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 0;flex-wrap:wrap;position:relative;z-index:2">
+        <a href="#top" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff">
+          <span style="display:grid;place-items:center;width:46px;height:38px;margin:0 4px;background:#80DAFF;transform:skewX(-14deg)"><span style="transform:skewX(14deg);color:#06131c;font-family:'Bebas Neue',sans-serif;font-size:26px;line-height:1;padding-top:3px">NK</span></span>
+          <span style="font-family:'Bebas Neue',sans-serif;letter-spacing:0.03em;font-weight:400;font-size:32px;line-height:1;padding-top:3px">Nate Kennedy</span>
+        </a>
+        <nav style="display:flex;gap:20px;font-weight:600;font-size:15px;align-items:center;flex-wrap:wrap">
+          <a href="About.dc.html" style="text-decoration:none;color:#fff" style-hover="color:#80DAFF">About Me</a>
+          <span style="width:1px;height:20px;background:#23394a"></span>
+          <div style="display:flex;gap:6px;align-items:center">
+            <a href="https://twitter.com/natekennedymd" aria-label="X" style="display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:#fff;text-decoration:none" style-hover="background:#0d2433;color:#80DAFF"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.9-6.4L6.3 22H3.2l7.3-8.3L1 2h6.3l4.4 5.9L18.9 2zm-1.1 18.1h1.7L6.3 3.8H4.5l13.3 16.3z"></path></svg></a>
+            <a href="https://www.youtube.com/natekennedymd" aria-label="YouTube" style="display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:#fff;text-decoration:none" style-hover="background:#0d2433;color:#80DAFF"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"></path></svg></a>
+            <a href="https://www.linkedin.com/in/natekennedymd/" aria-label="LinkedIn" style="display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:#fff;text-decoration:none" style-hover="background:#0d2433;color:#80DAFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"></path></svg></a>
+            <a href="https://www.instagram.com/natekennedymd/" aria-label="Instagram" style="display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:#fff;text-decoration:none" style-hover="background:#0d2433;color:#80DAFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"></circle></svg></a>
+            <a href="https://www.facebook.com/natekennedymd" aria-label="Facebook" style="display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:#fff;text-decoration:none" style-hover="background:#0d2433;color:#80DAFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"></path></svg></a>
+          </div>
+        </nav>
+      </header>
+
+      <sc-if value="{{ heroSplit }}" hint-placeholder-val="{{ true }}">
+        <div id="top" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;align-items:end;min-height:620px">
+          <div style="display:flex;flex-direction:column;gap:28px;padding:48px 0 72px;position:relative;z-index:2">
+            <span style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#80DAFF">Builder · Operator · Marketer</span>
+            <h1 style="margin:0;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * clamp(64px,8vw,112px));line-height:var(--nk-lh,0.92);text-wrap:balance">Uncommon Advice &amp; frameworks to help you <span style="color:#80DAFF">win in business.</span></h1>
+            <p style="margin:0;font-size:18px;line-height:1.6;color:#c4ced5;max-width:520px">I write a weekly letter called <strong style="color:#fff">Uncommon Advice</strong>. Actionable lessons on marketing, AI systems, and building a business that supports the life you want.</p>
+            <div id="signup">
+              <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+                <form onSubmit="{{ submit }}" style="display:flex;flex-wrap:wrap;gap:8px;max-width:520px">
+                  <input type="email" required="required" placeholder="Enter your email" value="{{ email }}" onChange="{{ setEmail }}" style="flex:1 1 240px;min-width:0;height:56px;padding:0 18px;font:inherit;font-size:16px;color:#fff;background:#0d2433;border:1px solid #23394a;border-radius:6px;outline:none" style-focus="border-color:#80DAFF">
+                  <button type="submit" style="height:56px;padding:0 28px;border:0;border-radius:6px;background:#80DAFF;color:#06131c;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 24px);cursor:pointer" style-hover="background:#fff">Subscribe free</button>
+                </form>
+              </sc-if>
+              <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+                <div style="max-width:520px;padding:18px;border-radius:6px;background:#0d2433;border:1px solid #80DAFF;font-size:15px;line-height:1.5">You're in. First letter lands at <strong>{{ email }}</strong> this week.</div>
+              </sc-if>
+            </div>
+          </div>
+          <div style="position:relative;align-self:stretch;min-height:420px">
+            <img src="assets/nate.jpg" alt="Nate Kennedy" style="position:absolute;right:-32px;bottom:0;height:100%;max-height:640px;width:auto;max-width:none;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 30%);mask-image:linear-gradient(to right,transparent 0%,#000 30%)">
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ heroCentered }}" hint-placeholder-val="{{ false }}">
+        <div id="top" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px;padding:56px 0 96px">
+          <img src="assets/nate.jpg" alt="Nate Kennedy" style="width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:center top;box-shadow:0 0 0 6px #06131c,0 0 0 8px #80DAFF">
+          <span style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#80DAFF">Builder · Operator · Marketer</span>
+          <h1 style="margin:0;max-width:980px;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * clamp(64px,8vw,120px));line-height:var(--nk-lh,0.92);text-wrap:balance">Uncommon Advice &amp; frameworks to help you <span style="color:#80DAFF">win in business.</span></h1>
+          <p style="margin:0;font-size:18px;line-height:1.6;color:#c4ced5;max-width:580px;text-wrap:pretty">I write a weekly letter called <strong style="color:#fff">Uncommon Advice</strong>. Actionable lessons on marketing, AI systems, and building a business that supports the life you want.</p>
+          <div id="signup" style="width:100%;max-width:540px">
+            <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+              <form onSubmit="{{ submit }}" style="display:flex;flex-wrap:wrap;gap:8px">
+                <input type="email" required="required" placeholder="Enter your email" value="{{ email }}" onChange="{{ setEmail }}" style="flex:1 1 240px;min-width:0;height:56px;padding:0 18px;font:inherit;font-size:16px;color:#fff;background:#0d2433;border:1px solid #23394a;border-radius:6px;outline:none" style-focus="border-color:#80DAFF">
+                <button type="submit" style="height:56px;padding:0 28px;border:0;border-radius:6px;background:#80DAFF;color:#06131c;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 24px);cursor:pointer" style-hover="background:#fff">Subscribe free</button>
+              </form>
+            </sc-if>
+            <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+              <div style="padding:18px;border-radius:6px;background:#0d2433;border:1px solid #80DAFF;font-size:15px;line-height:1.5">You're in. First letter lands at <strong>{{ email }}</strong> this week.</div>
+            </sc-if>
+          </div>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ heroBg }}" hint-placeholder-val="{{ false }}">
+        <div id="top" style="display:flex;flex-direction:column;justify-content:center;gap:28px;min-height:640px;padding:40px 0 96px;max-width:640px;position:relative;z-index:2">
+          <span style="font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#80DAFF">Builder · Operator · Marketer</span>
+          <h1 style="margin:0;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * clamp(64px,8vw,112px));line-height:var(--nk-lh,0.92);text-wrap:balance">Uncommon Advice &amp; frameworks to help you <span style="color:#80DAFF">win in business.</span></h1>
+          <p style="margin:0;font-size:18px;line-height:1.6;color:#c4ced5;max-width:520px">I write a weekly letter called <strong style="color:#fff">Uncommon Advice</strong>. Actionable lessons on marketing, AI systems, and building a business that supports the life you want.</p>
+          <div id="signup">
+            <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+              <form onSubmit="{{ submit }}" style="display:flex;flex-wrap:wrap;gap:8px;max-width:520px">
+                <input type="email" required="required" placeholder="Enter your email" value="{{ email }}" onChange="{{ setEmail }}" style="flex:1 1 240px;min-width:0;height:56px;padding:0 18px;font:inherit;font-size:16px;color:#fff;background:#0d2433;border:1px solid #23394a;border-radius:6px;outline:none" style-focus="border-color:#80DAFF">
+                <button type="submit" style="height:56px;padding:0 28px;border:0;border-radius:6px;background:#80DAFF;color:#06131c;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 24px);cursor:pointer" style-hover="background:#fff">Subscribe free</button>
+              </form>
+            </sc-if>
+            <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+              <div style="max-width:520px;padding:18px;border-radius:6px;background:#0d2433;border:1px solid #80DAFF;font-size:15px;line-height:1.5">You're in. First letter lands at <strong>{{ email }}</strong> this week.</div>
+            </sc-if>
+          </div>
+        </div>
+      </sc-if>
+    </div>
+  </section>
+
+  <div style="max-width:1240px;margin:0 auto;padding:0 32px">
+    <section id="work" style="display:flex;flex-direction:column;gap:28px;padding:96px 0 0">
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <h2 style="margin:0;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 56px);line-height:0.95">Work with my team</h2>
+        <span style="font-size:16px;color:#5b6871">Companies I own and operate</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px">
+          <a href="#" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:32px;min-height:160px;border-radius:10px;background:#f0f3f5;color:#06131c;text-decoration:none" style-hover="background:#80DAFF;color:#06131c">
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <img src="uploads/oa-2b-lockup-light.png" alt="Optimized Assets logo" style="height:52px;width:auto;max-width:100%;align-self:flex-start;mix-blend-mode:multiply">
+              <span style="font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 44px);line-height:0.95">Optimized Assets</span>
+              <span style="font-size:15px;line-height:1.5;color:#2a3740;max-width:340px">Hire an AI-Native Fractional Growth CMO that brings senior growth leadership and the campaigns to make it work.</span>
+            </div>
+            <span style="font-size:28px;line-height:1">→</span>
+          </a>
+          <a href="#" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:32px;min-height:160px;border-radius:10px;background:#f0f3f5;color:#06131c;text-decoration:none" style-hover="background:#80DAFF;color:#06131c">
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <img src="uploads/bi-lockup-cyan-tile-ink.png" alt="Better Inbound logo" style="height:40px;width:auto;max-width:100%;align-self:flex-start;mix-blend-mode:multiply">
+              <span style="font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 44px);line-height:0.95">Better Inbound</span>
+              <span style="font-size:15px;line-height:1.5;color:#2a3740;max-width:340px">The Agentic Customer Acquisition platform for service companies that want to book better appointments.</span>
+            </div>
+            <span style="font-size:28px;line-height:1">→</span>
+          </a>
+      </div>
+    </section>
+
+    <section id="book" style="margin:96px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 64px;align-items:center;padding:56px;border-radius:14px;background:#f0f3f5">
+      <div style="justify-self:center;width:100%;max-width:300px;aspect-ratio:2/3;box-shadow:0 24px 48px rgba(6,19,28,.22)">
+        <image-slot id="book-cover" placeholder="Drop book cover" shape="rect" style="display:block;width:100%;height:100%"></image-slot>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:20px;align-items:flex-start">
+        <span style="font-size:13px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#1D90FF">The book</span>
+        <h2 style="margin:0;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * clamp(52px,6vw,80px));line-height:var(--nk-lh,0.92)">All Gas. No Brakes.</h2>
+        <p style="margin:0;font-size:18px;line-height:1.6;color:#2a3740;max-width:480px;text-wrap:pretty">11 lessons I learned rebuilding my life and business after bankruptcy.</p>
+        <a href="https://www.amazon.com/All-Gas-No-Brakes-Millionaire/dp/B09QJZGFZ3/" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;height:56px;padding:0 28px;border-radius:6px;background:#06131c;color:#fff;text-decoration:none;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 24px)" style-hover="background:#1D90FF;color:#fff">Get the book →</a>
+      </div>
+    </section>
+
+    <sc-if value="{{ contentLists }}" hint-placeholder-val="{{ true }}">
+      <section id="content" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px;padding:96px 0 0">
+        <sc-for list="{{ columns }}" as="col" hint-placeholder-count="2">
+          <div style="display:flex;flex-direction:column">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:16px;border-bottom:2px solid #06131c">
+              <h2 style="margin:0;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 40px);line-height:1">{{ col.title }}</h2>
+              <a href="{{ col.allUrl }}" style="font-size:14px;font-weight:600">{{ col.allLabel }}</a>
+            </div>
+            <sc-for list="{{ col.items }}" as="it" hint-placeholder-count="4">
+              <a href="{{ it.url }}" style="display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid #e6eaec;text-decoration:none;color:#06131c" style-hover="color:#1D90FF">
+                <span style="font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 28px);line-height:1;color:#1D90FF">{{ it.n }}</span>
+                <span style="font-size:17px;font-weight:600;line-height:1.4;text-wrap:pretty">{{ it.title }}</span>
+              </a>
+            </sc-for>
+          </div>
+        </sc-for>
+      </section>
+    </sc-if>
+
+    <sc-if value="{{ contentCards }}" hint-placeholder-val="{{ false }}">
+      <section id="content" style="display:flex;flex-direction:column;gap:64px;padding:96px 0 0">
+        <sc-for list="{{ columns }}" as="col" hint-placeholder-count="2">
+          <div style="display:flex;flex-direction:column;gap:24px">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px">
+              <h2 style="margin:0;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 56px);line-height:0.95">{{ col.title }}</h2>
+              <a href="{{ col.allUrl }}" style="font-size:14px;font-weight:600">{{ col.allLabel }} →</a>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px">
+              <sc-for list="{{ col.items }}" as="it" hint-placeholder-count="4">
+                <a href="{{ it.url }}" style="display:flex;flex-direction:column;justify-content:space-between;gap:28px;padding:24px;min-height:220px;border:2px solid #06131c;border-radius:10px;text-decoration:none;color:#06131c;background:#fff" style-hover="background:#06131c;color:#fff">
+                  <span style="font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#1D90FF">{{ col.kind }} {{ it.n }}</span>
+                  <span style="font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 30px);line-height:1;text-wrap:balance">{{ it.title }}</span>
+                  <span style="font-size:14px;font-weight:600">{{ col.verb }} →</span>
+                </a>
+              </sc-for>
+            </div>
+          </div>
+        </sc-for>
+      </section>
+    </sc-if>
+
+    <sc-if value="{{ contentTabbed }}" hint-placeholder-val="{{ false }}">
+      <section id="content" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:56px;padding:96px 0 0;align-items:start">
+        <div style="display:flex;flex-direction:column;gap:24px;max-width:380px">
+          <h2 style="margin:0;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 64px);line-height:0.92">Latest from <span style="color:#1D90FF">Nate</span></h2>
+          <div style="display:flex;gap:6px;padding:4px;background:#f0f3f5;border-radius:8px;align-self:flex-start">
+            <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="2">
+              <button onClick="{{ t.pick }}" style="border:0;cursor:pointer;padding:10px 18px;border-radius:6px;font:inherit;font-size:15px;font-weight:600;background:{{ t.bg }};color:{{ t.fg }}">{{ t.label }}</button>
+            </sc-for>
+          </div>
+          <a href="{{ activeCol.allUrl }}" style="font-size:15px;font-weight:600">{{ activeCol.allLabel }} →</a>
+        </div>
+        <div style="display:flex;flex-direction:column;grid-column:span 2;min-width:0">
+          <sc-for list="{{ activeCol.items }}" as="it" hint-placeholder-count="4">
+            <a href="{{ it.url }}" style="display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:20px;align-items:center;padding:24px 0;border-top:1px solid #e6eaec;text-decoration:none;color:#06131c" style-hover="color:#1D90FF">
+              <span style="font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 48px);line-height:1;color:#80DAFF">{{ it.n }}</span>
+              <span style="font-size:20px;font-weight:600;line-height:1.35;text-wrap:pretty">{{ it.title }}</span>
+              <span style="font-size:14px;font-weight:600;color:#5b6871">{{ activeCol.verb }} →</span>
+            </a>
+          </sc-for>
+        </div>
+      </section>
+    </sc-if>
+
+    <section style="margin:96px 0 0;padding:72px 56px;border-radius:14px;background:#06131c;color:#fff;display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px">
+      <h2 style="margin:0;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * clamp(44px,5vw,64px));line-height:var(--nk-lh,0.95);text-wrap:balance">Get the <span style="color:#80DAFF">Uncommon Advice</span></h2>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:12px;width:100%;max-width:540px">
+        <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+          <form onSubmit="{{ submit }}" style="display:flex;flex-wrap:wrap;gap:8px;width:100%">
+            <input type="email" required="required" placeholder="Enter your email" value="{{ email }}" onChange="{{ setEmail }}" style="flex:1 1 220px;min-width:0;height:56px;padding:0 18px;font:inherit;font-size:16px;color:#fff;background:#0d2433;border:1px solid #23394a;border-radius:6px;outline:none" style-focus="border-color:#80DAFF">
+            <button type="submit" style="height:56px;padding:0 28px;border:0;border-radius:6px;background:#80DAFF;color:#06131c;font-family:var(--nk-d,'Bebas Neue'),sans-serif;letter-spacing:var(--nk-dl,0.01em);font-weight:var(--nk-dw,400);font-size:calc(var(--nk-ds,1) * 24px);cursor:pointer" style-hover="background:#fff">Subscribe</button>
+          </form>
+        </sc-if>
+        <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:18px;border-radius:6px;border:1px solid #80DAFF;font-size:15px">You're in. See you this week.</div>
+        </sc-if>
+        <span style="font-size:14px;color:#a9b5bd">Free, weekly. Unsubscribe anytime.</span>
+      </div>
+    </section>
+
+    <footer style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;padding:96px 0 48px">
+      <div style="display:flex;align-items:center;gap:12px">
+        <span style="display:grid;place-items:center;width:64px;height:54px;margin:0 6px;background:#06131c;transform:skewX(-14deg)"><span style="transform:skewX(14deg);color:#80DAFF;font-family:'Bebas Neue',sans-serif;font-size:38px;line-height:1;padding-top:4px">NK</span></span>
+        <span style="font-family:'Bebas Neue',sans-serif;letter-spacing:0.03em;font-weight:400;font-size:48px;line-height:1;padding-top:4px">Nate Kennedy</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-end">
+        <div style="display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px">
+          <a href="https://twitter.com/natekennedymd">X</a>
+          <a href="https://www.youtube.com/natekennedymd">YouTube</a>
+          <a href="https://www.linkedin.com/in/natekennedymd/">LinkedIn</a>
+          <a href="https://www.instagram.com/natekennedymd/">Instagram</a>
+          <a href="https://www.tiktok.com/@natekennedymd/">TikTok</a>
+          <a href="mailto:nate@natekennedy.com">Email</a>
+        </div>
+        <span style="font-size:13px;color:#5b6871">© 2026 Nate Kennedy · <a href="https://natekennedy.com/privacy">Privacy</a> · <a href="https://natekennedy.com/terms">Terms</a></span>
+      </div>
+    </footer>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;fonts&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Bebas Neue + Inter&quot;,&quot;Anton + Inter&quot;,&quot;Oswald + DM Sans&quot;,&quot;Helvetica&quot;,&quot;Modern Strategist (Plus Jakarta + Inter)&quot;,&quot;Editorial (Instrument Serif + DM Sans)&quot;,&quot;Minimalist (Space Grotesk + IBM Plex)&quot;,&quot;Approachable (Outfit + Lato)&quot;,&quot;Single-Font (Manrope)&quot;],&quot;default&quot;:&quot;Bebas Neue + Inter&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Type&quot;},&quot;heroLayout&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Split photo&quot;,&quot;Centered&quot;,&quot;Photo background&quot;],&quot;default&quot;:&quot;Centered&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Layout&quot;},&quot;contentLayout&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Numbered lists&quot;,&quot;Cards&quot;,&quot;Tabbed&quot;],&quot;default&quot;:&quot;Tabbed&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Layout&quot;},&quot;showContent&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Layout&quot;}}">
+const FONTS = {
+  'Bebas Neue + Inter': { d: "'Bebas Neue'", b: 'Inter', w: 400, s: 1 },
+  'Anton + Inter': { d: 'Anton', b: 'Inter', w: 400, s: 0.82 },
+  'Oswald + DM Sans': { d: 'Oswald', b: "'DM Sans'", w: 600, s: 0.86 },
+  'Helvetica': { d: "'Helvetica Neue',Helvetica,Arial", b: "'Helvetica Neue',Helvetica,Arial", w: 700, s: 0.8, l: '-0.01em', lh: 1 },
+  'Modern Strategist (Plus Jakarta + Inter)': { d: "'Plus Jakarta Sans'", b: 'Inter', w: 700, s: 0.72, l: '-0.02em', lh: 1.02 },
+  'Editorial (Instrument Serif + DM Sans)': { d: "'Instrument Serif'", b: "'DM Sans'", w: 400, s: 0.96, l: '-0.005em', lh: 0.98 },
+  'Minimalist (Space Grotesk + IBM Plex)': { d: "'Space Grotesk'", b: "'IBM Plex Sans'", w: 700, s: 0.72, l: '-0.02em', lh: 1.02 },
+  'Approachable (Outfit + Lato)': { d: 'Outfit', b: 'Lato', w: 600, s: 0.76, l: '-0.01em', lh: 1.02 },
+  'Single-Font (Manrope)': { d: 'Manrope', b: 'Manrope', w: 800, s: 0.72, l: '-0.02em', lh: 1.02 }
+};
+class Component extends DCLogic {
+  state = { email: '', submitted: false, tab: 0 };
+  applyFonts() {
+    const key = ['Instrument Serif + Inter','Roboto Slab + Inter','Roboto Slab + Helvetica'].includes(this.props.fonts) ? 'Helvetica' : this.props.fonts;
+    const f = FONTS[key] || FONTS['Bebas Neue + Inter'];
+    const r = document.documentElement.style;
+    r.setProperty('--nk-d', f.d); r.setProperty('--nk-b', f.b);
+    r.setProperty('--nk-dw', String(f.w)); r.setProperty('--nk-ds', String(f.s));
+    r.setProperty('--nk-dl', f.l || '0.01em'); r.setProperty('--nk-lh', String(f.lh || 0.92));
+  }
+  componentDidMount() { this.applyFonts(); }
+  componentDidUpdate() { this.applyFonts(); }
+  renderVals() {
+    const base = 'https://natekennedy.com/podcast/';
+    const dd = 'https://natekennedy.com/category/dailydose';
+    const hero = this.props.heroLayout ?? 'Split photo';
+    const content = this.props.contentLayout ?? 'Numbered lists';
+    const show = this.props.showContent ?? true;
+    const columns = [
+      { title: 'Podcast', kind: 'Episode', verb: 'Listen', allUrl: 'https://natekennedy.com/category/podcast', allLabel: 'All episodes', items: [
+        { n: '01', title: 'The Rise of the Solopreneur', url: base + 'the-rise-of-the-solopreneur' },
+        { n: '02', title: 'Million Dollar Audiences, Twitter vs. Threads, and the Truth About Multitasking', url: base + 'million-dollar-audiences-twitter-vs-threads-and-the-truth-about-multitasking' },
+        { n: '03', title: 'Becoming an A-Player', url: base + 'becoming-an-a-player' },
+        { n: '04', title: 'Athlete Factory, Newsletter Monetization, and the Power of Proving Yourself Right', url: base + 'athlete-factory-newsletter-monetization-and-the-power-of-proving-yourself-right' }
+      ] },
+      { title: 'Insights', kind: 'Insight', verb: 'Read', allUrl: dd, allLabel: 'All insights', items: [
+        { n: '01', title: 'Is Money Drying Up?', url: dd },
+        { n: '02', title: 'Money Just Changes Its Flow Pattern', url: dd },
+        { n: '03', title: 'Entrepreneurs Have More Options Than Ever', url: dd },
+        { n: '04', title: 'A Simple Trick for Landing Clients at Live Events', url: dd }
+      ] }
+    ];
+    return {
+      email: this.state.email,
+      submitted: this.state.submitted,
+      notSubmitted: !this.state.submitted,
+      setEmail: e => this.setState({ email: e.target.value }),
+      submit: e => { e.preventDefault(); this.setState({ submitted: true }); },
+      heroSplit: hero === 'Split photo',
+      heroCentered: hero === 'Centered',
+      heroBg: hero === 'Photo background',
+      contentLists: show && content === 'Numbered lists',
+      contentCards: show && content === 'Cards',
+      contentTabbed: show && content === 'Tabbed',
+      columns,
+      activeCol: columns[this.state.tab],
+      tabs: columns.map((c, i) => ({ label: c.title, bg: this.state.tab === i ? '#06131c' : 'transparent', fg: this.state.tab === i ? '#fff' : '#06131c', pick: () => this.setState({ tab: i }) })),
+      companies: [
+        { name: 'Optimized Assets', logo: 'uploads/oa-2b-lockup-light.png', logoH: '52px', desc: 'Hire an AI-Native Fractional Growth CMO that brings senior growth leadership and the campaigns to make it work.' },
+        { name: 'Better Inbound', logo: 'uploads/bi-lockup-cyan-tile-ink.png', logoH: '40px', desc: 'The Agentic Customer Acquisition platform for service companies that want to book better appointments.' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

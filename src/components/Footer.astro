@@ -1,0 +1,33 @@
+---
+import Logo from './Logo.astro';
+import { socials, external } from '../data/site';
+const year = new Date().getFullYear();
+---
+
+<footer>
+  <Logo variant="footer" />
+  <div class="right">
+    <div class="links">
+      <a href={socials.x} {...external}>X</a>
+      <a href={socials.youtube} {...external}>YouTube</a>
+      <a href={socials.linkedin} {...external}>LinkedIn</a>
+      <a href={socials.instagram} {...external}>Instagram</a>
+      <a href={socials.tiktok} {...external}>TikTok</a>
+    </div>
+    <span class="legal">© {year} Nate Kennedy · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span>
+  </div>
+</footer>
+
+<style>
+  footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    padding: 96px 0 48px;
+  }
+  .right { display: flex; flex-direction: column; gap: 10px; align-items: flex-end; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; }
+  .legal { font-size: 13px; color: var(--muted); }
+</style>

@@ -1,0 +1,70 @@
+---
+import { render } from 'astro:content';
+import { Image } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import NewsletterCTA from '../../components/NewsletterCTA.astro';
+import { getEpisodes, episodeUrl, formatDate, type Episode } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const episodes = await getEpisodes();
+  return episodes.map((entry, i) => ({
+    params: { slug: entry.id },
+    props: { entry, newer: episodes[i - 1], older: episodes[i + 1] },
+  }));
+}
+
+interface Props {
+  entry: Episode;
+  newer?: Episode;
+  older?: Episode;
+}
+const { entry, newer, older } = Astro.props;
+const { Content } = await render(entry);
+const bz = entry.data.buzzsprout;
+---
+
+<Base title={`${entry.data.title} | Nate Kennedy Podcast`} description={entry.data.excerpt ?? entry.data.title}>
+  <PageHero slot="hero" eyebrow="Podcast" title={entry.data.title} meta={formatDate(entry.data.date)} />
+
+  <div class="episode">
+    {entry.data.image && (
+      <Image src={entry.data.image} alt="" widths={[700, 1400]} sizes="(min-width: 764px) 700px, 100vw" class="art" />
+    )}
+    {bz && (
+      <iframe
+        class="player"
+        title={`Listen: ${entry.data.title}`}
+        src={`https://www.buzzsprout.com/${bz.show}/episodes/${bz.episode}?client_source=small_player&iframe=true`}
+        loading="lazy"
+        scrolling="no"
+      ></iframe>
+    )}
+    <div class="prose"><Content /></div>
+
+    <nav class="pager" aria-label="More episodes">
+      {newer ? <a href={episodeUrl(newer)}>← {newer.data.title}</a> : <span />}
+      {older ? <a href={episodeUrl(older)} class="older">{older.data.title} →</a> : <span />}
+    </nav>
+    <a href="/podcast" class="all">All episodes →</a>
+  </div>
+
+  <NewsletterCTA />
+</Base>
+
+<style>
+  .episode { max-width: 700px; margin: 0 auto; padding: 96px 0 0; display: flex; flex-direction: column; gap: 32px; }
+  .art { width: 100%; height: auto; border-radius: 10px; }
+  .player { width: 100%; height: 200px; border: 0; }
+  .pager {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding-top: 32px;
+    border-top: 1px solid var(--hairline);
+    font-size: 15px;
+    font-weight: 600;
+  }
+  .older { text-align: right; }
+  .all { font-size: 15px; font-weight: 600; }
+</style>

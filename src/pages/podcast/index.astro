@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import PostCard from '../../components/PostCard.astro';
+import NewsletterCTA from '../../components/NewsletterCTA.astro';
+import { getEpisodes, episodeUrl } from '../../lib/content';
+
+const episodes = await getEpisodes();
+---
+
+<Base title="Podcast | Nate Kennedy" description="Every episode of Nate Kennedy's podcast on marketing, newsletters and building a business.">
+  <PageHero slot="hero" eyebrow="Podcast" title="Every episode" sub={`${episodes.length} conversations on marketing, newsletters, and building a business that supports the life you want.`} />
+  <section class="grid">
+    {episodes.map((e) => (
+      <PostCard href={episodeUrl(e)} title={e.data.title} excerpt={e.data.excerpt} image={e.data.image} verb="Listen" aspect="2 / 1" />
+    ))}
+  </section>
+  <NewsletterCTA />
+</Base>
+
+<style>
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+    gap: 16px;
+    padding: 96px 0 0;
+  }
+</style>

@@ -1,0 +1,110 @@
+---
+interface Props {
+  variant: 'hero' | 'cta';
+}
+const { variant } = Astro.props;
+const isHero = variant === 'hero';
+---
+
+<div class:list={['signup', variant]} data-signup data-variant={variant}>
+  <form novalidate>
+    <label class="sr-only" for={`email-${variant}`}>Email address</label>
+    <input id={`email-${variant}`} type="email" name="email" required placeholder="Enter your email" autocomplete="email" />
+    <button type="submit" class="btn btn-cyan">{isHero ? 'Subscribe free' : 'Subscribe'}</button>
+    <p class="error" role="alert" hidden></p>
+  </form>
+  <div class="success" role="status" hidden>
+    {isHero ? (
+      <>You're in. First letter lands at <strong data-email></strong> this week.</>
+    ) : (
+      <>You're in. See you this week.</>
+    )}
+  </div>
+</div>
+
+<style>
+  form { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
+  input {
+    flex: 1 1 240px;
+    min-width: 0;
+    height: 56px;
+    padding: 0 18px;
+    font: inherit;
+    font-size: 16px;
+    color: var(--white);
+    background: var(--ink-2);
+    border: 1px solid var(--ink-line);
+    border-radius: 6px;
+    outline: none;
+    transition: border-color var(--ease);
+  }
+  .cta input { flex-basis: 220px; }
+  input:focus { border-color: var(--cyan); }
+  input[aria-invalid='true'] { border-color: #ff8a8a; }
+  button[disabled] { opacity: 0.7; cursor: progress; }
+  .error { flex-basis: 100%; margin: 4px 0 0; font-size: 14px; color: #ff8a8a; text-align: left; }
+  .success {
+    padding: 18px;
+    border-radius: 6px;
+    border: 1px solid var(--cyan);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .hero .success { background: var(--ink-2); }
+</style>
+
+<script>
+  // Posts to our server route, which adds the subscriber in beehiiv.
+  async function subscribe(email: string) {
+    const res = await fetch('/api/subscribe', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email }),
+    });
+    if (!res.ok) {
+      const data = await res.json().catch(() => ({}));
+      throw new Error(data.error || 'Something went wrong. Please try again.');
+    }
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-signup]').forEach((root) => {
+    const form = root.querySelector('form')!;
+    const input = form.querySelector('input')!;
+    const button = form.querySelector('button')!;
+    const error = form.querySelector<HTMLElement>('.error')!;
+    const success = root.querySelector<HTMLElement>('.success')!;
+
+    const showError = (msg: string) => {
+      error.textContent = msg;
+      error.hidden = false;
+      input.setAttribute('aria-invalid', 'true');
+    };
+
+    input.addEventListener('input', () => {
+      error.hidden = true;
+      input.removeAttribute('aria-invalid');
+    });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!input.checkValidity()) {
+        showError('Please enter a valid email address.');
+        input.focus();
+        return;
+      }
+      const email = input.value.trim();
+      button.disabled = true;
+      try {
+        await subscribe(email);
+        const slot = success.querySelector('[data-email]');
+        if (slot) slot.textContent = email;
+        form.hidden = true;
+        success.hidden = false;
+      } catch (err) {
+        showError(err instanceof Error ? err.message : 'Something went wrong. Please try again.');
+      } finally {
+        button.disabled = false;
+      }
+    });
+  });
+</script>
