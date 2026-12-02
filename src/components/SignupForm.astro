@@ -24,8 +24,10 @@ const isHero = variant === 'hero';
 
 <style>
   form { display: flex; flex-wrap: wrap; gap: 8px; width: 100%; }
+  /* Input takes nearly all spare room when side by side; once the button
+     wraps onto its own line it grows to full width. */
   input {
-    flex: 1 1 240px;
+    flex: 999 1 240px;
     min-width: 0;
     height: 56px;
     padding: 0 18px;
@@ -39,6 +41,7 @@ const isHero = variant === 'hero';
     transition: border-color var(--ease);
   }
   .cta input { flex-basis: 220px; }
+  button { flex: 1 1 auto; justify-content: center; }
   input:focus { border-color: var(--cyan); }
   input[aria-invalid='true'] { border-color: #ff8a8a; }
   button[disabled] { opacity: 0.7; cursor: progress; }
