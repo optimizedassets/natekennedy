@@ -5,7 +5,7 @@ Astro build of the design in `design/` (see `design/README.md` for the full spec
 ```bash
 npm install
 npm run dev      # http://localhost:4321
-npm run build    # static output in dist/
+npm run build    # Vercel output in .vercel/output/
 ```
 
 ## Structure
@@ -20,7 +20,10 @@ npm run build    # static output in dist/
 - `src/styles/global.css` — design tokens and shared classes
 
 ## Still to do
-- **Newsletter (beehiiv):** copy `.env.example` to `.env` and add `BEEHIIV_API_KEY` (set the same vars on the host). The forms POST to `/api/subscribe` (`src/pages/api/subscribe.ts`), which adds the subscriber to Uncommon Advice with the welcome email on. Pages are static; only that route runs on the server, via the Node adapter in `astro.config.mjs`. Swap the adapter to match the host (Vercel, Netlify, Cloudflare).
+- **Newsletter (beehiiv):** copy `.env.example` to `.env` and add `BEEHIIV_API_KEY`, and add the same variable in Vercel (Project → Settings → Environment Variables). The forms POST to `/api/subscribe` (`src/pages/api/subscribe.ts`), which adds the subscriber to Uncommon Advice with the welcome email on.
+
+## Deploying
+Hosted on Vercel with `@astrojs/vercel`. Pages are static; only `/api/subscribe` runs as a function. In the Vercel project use the **Astro** framework preset and leave Output Directory unset.
 - **Company URLs:** Optimized Assets and Better Inbound links are `#` in `src/data/site.ts`.
 - **Privacy / Terms:** copied as-is from the old site (last updated 2016). They name old products and don't mention beehiiv; worth a legal refresh.
 
