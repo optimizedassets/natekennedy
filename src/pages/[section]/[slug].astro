@@ -24,7 +24,7 @@ const { entry, newer, older } = Astro.props;
 const { Content } = await render(entry);
 ---
 
-<Base title={`${entry.data.title} | Nate Kennedy`} description={entry.data.excerpt ?? entry.data.title}>
+<Base title={`${entry.data.title} | Nate Kennedy`} description={entry.data.excerpt ?? entry.data.title} image={entry.data.image} imageAlt={entry.data.title}>
   <section slot="hero" class="dark">
     <div class="container"><Header /></div>
   </section>
