@@ -100,7 +100,7 @@ Type scale used: 13, 14, 15, 16, 17, 18, 19, 20px (body); 24, 28, 30, 32, 40, 44
 - Flex, wrap, space-between, align end, gap 24px, padding 96px 0 48px.
 - Left: footer logo (above).
 - Right column (align end, gap 10px):
-  - Text links (gap 8px 20px, 14px): X, YouTube, LinkedIn, Instagram, TikTok (https://www.tiktok.com/@natekennedymd/), Email (mailto:nate@natekennedy.com).
+  - Text links (gap 8px 20px, 14px): X, YouTube, LinkedIn, Instagram, TikTok (https://www.tiktok.com/@natekennedymd/). No email link.
   - "© 2026 Nate Kennedy · Privacy · Terms", 13px `#5B6871` (links to /privacy and /terms).
 
 ---
