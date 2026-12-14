@@ -24,7 +24,7 @@ const { Content } = await render(entry);
 const bz = entry.data.buzzsprout;
 ---
 
-<Base title={`${entry.data.title} | Nate Kennedy Podcast`} description={entry.data.excerpt ?? entry.data.title}>
+<Base title={`${entry.data.title} | Nate Kennedy Podcast`} description={entry.data.excerpt ?? entry.data.title} image={entry.data.image} imageAlt={entry.data.title}>
   <PageHero slot="hero" eyebrow="Podcast" title={entry.data.title} meta={formatDate(entry.data.date)} />
 
   <div class="episode">
